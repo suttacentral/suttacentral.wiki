@@ -5,7 +5,7 @@ Install pyenv and pyenv-virtualenv, if required, then run:
 
 ```
 pyenv install 3.6.1
-pyenv virtualenv next-sc
+pyenv virtualenv 3.6.1 next-sc
 ```
 
 ## Clone repository in desired location, using
