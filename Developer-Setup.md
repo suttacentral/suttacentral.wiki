@@ -3,6 +3,11 @@
 
 Install pyenv and pyenv-virtualenv: https://github.com/pyenv/pyenv-installer
 
+Install dependencies
+```
+sudo apt-get install build-essential python-dev
+```
+
 Then run:
 
 ```
