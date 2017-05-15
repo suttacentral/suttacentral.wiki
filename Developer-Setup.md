@@ -1,7 +1,9 @@
 
 ## Install a python environment
 
-Install pyenv and pyenv-virtualenv, if required, then run:
+Install pyenv and pyenv-virtualenv: https://github.com/pyenv/pyenv-installer
+
+Then run:
 
 ```
 pyenv install 3.6.1
