@@ -19,6 +19,10 @@ pyenv virtualenv 3.6.1 next-sc
 
 ```
 git clone git@github.com:suttacentral/next-sc.git
+```
+
+Setup python environment for the project folder
+```
 cd next-sc
 pyenv local next-sc
 pip install -r python-requirements.txt
