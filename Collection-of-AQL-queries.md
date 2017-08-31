@@ -1,4 +1,4 @@
-##Simple Queries
+## Simple Queries
 
 ```
 /* return all language objects */
@@ -22,7 +22,7 @@ FOR entry IN 1..19 INBOUND @sutta_id root_edges
 ``` 
 
 
-##Insertion/update queries
+## Insertion/update queries
 
 ```
 /* This query creates edges between texts and their translations */
@@ -36,7 +36,7 @@ FOR sutta IN root
         } INTO text_edges
 ```
 
-##Complex Queries
+## Complex Queries
 
 ```
 /* This query roughly produces the menu structure. */
