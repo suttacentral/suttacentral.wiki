@@ -1,6 +1,11 @@
 ## Simple Queries
 
 ```
+/* return language object by key */
+RETURN DOCUMENT('language', 'pi')
+```
+
+```
 /* return all language objects */
 FOR l IN language
     return l
