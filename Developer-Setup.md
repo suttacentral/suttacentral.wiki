@@ -1,3 +1,4 @@
+# OUTDATED!!! Please use [README](https://github.com/suttacentral/next-sc#11-running-the-project) instead.
 
 ## Install a python environment
 
