@@ -36,11 +36,14 @@ original_three_letters.svg: https://github.com/suttacentral/suttacentral-data/bl
 
 5. It will create a bubble speech icon with "cut" shape of letters. Save file as "**Optimized SVG**", it's the lowest weight.
 
+**Optimization:**
+https://jakearchibald.github.io/svgomg/
+
 **Implementation:**
 
 Open img/sc-language-icons.html
 Open SVG icon (for example in sublime)
-Remove line with: <?xml version"
+Remove line with: <?xml version" (not needed if before icon was optimazed by
 Remove line with: <!-- Created with Inkscape (http://www.inkscape.org/) -->
 Change `<svg` and `</svg>` to: `<g id="XX"` and `</g>`
  
