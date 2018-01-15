@@ -41,10 +41,10 @@ https://jakearchibald.github.io/svgomg/
 
 **Implementation:**
 
-Open img/sc-language-icons.html
-Open SVG icon (for example in sublime)
-Remove line with: <?xml version" (not needed if before icon was optimazed by
-Remove line with: <!-- Created with Inkscape (http://www.inkscape.org/) -->
-Change `<svg` and `</svg>` to: `<g id="XX"` and `</g>`
+* Open img/sc-language-icons.html
+* Open SVG icon (for example in sublime)
+* Remove line with: <?xml version" (not needed if before icon was optimized)
+* Remove line with: <!-- Created with Inkscape (http://www.inkscape.org/) --> (not needed if before icon was optimized)
+* Change `<svg` and `</svg>` to: `<g id="XX"` and `</g>`
  
 ![](https://github.com/suttacentral/suttacentral-data/blob/master/svgimages/Screenshot_90.png)
