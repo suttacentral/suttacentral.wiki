@@ -21,7 +21,7 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 
 * Follow-up / outstanding items:
 
-	* **Epub cover:** Bhante will text use weasyprint (converts a HTML document to a PNG or PDF & has good support for CSS and Fonts) to generate cover and if satisfied will this will be the the chosen solution. The LaTeX question will be deferred till later when print is more of an issue.  
+	* **Epub cover:** Bhante will test weasyprint (converts a HTML document to a PNG or PDF & has good support for CSS and Fonts) to generate cover and if satisfied will this will be the the chosen solution. The LaTeX question will be deferred till later when print is more of an issue.  
 
 	* **Vinaya pootlisation:** a meeting with Aj. Brahmali can probably be scheduled for 15/06
 	
