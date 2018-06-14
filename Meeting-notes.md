@@ -1,0 +1,234 @@
+## Meeting notes
+This is a record of SC dev team meeting notes beginning from 21 April 2018. Links to the most recent five meeting summaries are listed below in descending order. For anything earlier, month-year references can be added to the URL (eg. `#0618`) to jump to the general vicinity (if meetings were had during that month). Naturally, `ctrl+f` can be used to look for something specific. 
+
+[14 Jun 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#6-jun-2018)<br>
+[6 Jun 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#6-jun-2018)<br>
+[17 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#17-may-2018)<br>
+[3 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#3-may-2018)<br>
+[26 April 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#26-april-2018)
+
+<br>
+
+#### 06/18
+
+
+# 14 Jun 2018
+
+* Go around
+	
+	* Almost ready to support the translators working on pootle.
+	* Bits & bobs
+
+* Follow-up / outstanding items:
+
+	* **Epub cover:** Bhante will text use weasyprint (converts a HTML document to a PNG or PDF & has good support for CSS and Fonts) to generate cover and if satisfied will this will be the the chosen solution. The LaTeX question will be deferred till later when print is more of an issue.  
+
+	* **Vinaya pootlisation:** a meeting with Aj. Brahmali can probably be scheduled for 15/06
+	
+	* **AN numbering:** Blake will handle [#947](https://github.com/suttacentral/suttacentral/issues/947)
+	
+	* **URL design:** The point will be revisited as part of polymer 3 upgrade and left for Hubert or Kuba to implement. 
+
+* [Dhammapada structure](https://github.com/suttacentral/suttacentral/issues/817)
+
+	* Deferred until Ayya & Bhante have more time.
+
+* [Cullavagga project](https://github.com/sujato/drafts/blob/master/cullavagga/dpcv-project.md) ([Hinuber fragment transcription](https://github.com/suttacentral/suttacentral/issues/1025))
+
+	* Bhante spoke to Mark Allen and he is happy to support the project with eg. carbon dating (& securing funding). Mark also highlighted that Dhammakaya have scanned manuscript and likely have thousands of images, but they are not available anywhere and it might be worth looking into. 
+
+	* Ven Sunyo will help do transcription of Hinuber text while in Holland.
+
+
+* [BDRC metadata proposal](https://github.com/suttacentral/suttacentral/issues/1028)
+
+	* metadata structure will be inherited from BDRC
+	
+	* it allows us to properly register and acknowledge contributions by translators & their background which can be submitted to WorldCat
+	
+	* principally this is to be applied to pootle texts going forward (and only when there's some time can be applied to legacy html texts)
+	
+	* The first step towards implementation will be to see the results of (BDRC's) Elie test case (SF 101 Rāṣṭrapāla) due shortly. Following this, BDRC can assist with the practicalities of going forward. 
+	
+* Translation teams update
+
+	* Three people in Singapore + Yi Chung have expressed interest in working on a Chinese translation for the site. Lemon on D&D may also be interested in helping. A team will be pulled together to get started. 
+
+<br>
+
+# 6 Jun 2018
+
+* Follow-up / outstanding items:
+
+	* Bhante will get in touch with Anders re invitation to Stride & meetings when back in Perth
+	
+	* Bhante has had a meeting with STX today to see if Huburt can be hired for three months. Pending availability potential jobs include: Polymer 3, PWA, Safari problems, performance testing, element upgrades (particularly rebuilding cards in LitElement as per [#1019](https://github.com/suttacentral/suttacentral/issues/1019)). The possibility will be revisited in mid-July following the completion of his current project.
+	
+	   * Kuba may be sought (paying respect to his contractual obligations to STX) for hire if necessary.
+	
+	* Sentry installation has been completed. Config has been postponed till Huburt's (possible) hire. 
+
+* epub
+
+	* Blake will look at generating a cover using a template. 
+
+
+* Pootle Vinaya texts
+
+	* Segmentation to be done using Bhante's method of going by punctuation and adding notes of any issues. 
+
+	* Can be uploaded to the site with a 'draft' note.
+	
+	* Corrupted files need to be examined
+
+	* Ayya will meet with Aj. Brahmali next week to go over texts. 
+
+
+* Pootle update text-numbers an/sn
+
+	* Blake needs to review GitHub issue #947
+
+
+* URL design
+
+	* ID's should be at the end? (so, https://suttacentral.net/mn2/en/sujato should be, https://suttacentral.net/en/sujato/mn2) This will allow a simpler way of referencing segments.
+
+	* Solutions: redirect current form to suggestion, or perhaps a frontend amendment
+
+	* To be revisited next week.
+
+
+<br>
+
+#### 05/18
+
+
+# 17 May 2018
+
+* Go around:
+
+	* Blake has focused on making SC friendly for bots, tended to bugs & sorted out the onebox thingy.
+	* Ayya has dealt with error messages, file splitting & menu stuff, is awaiting Bhante's feedback on tickets and has been playing with drills.
+	* Bhante has had meetings with Rémy (Yasoj) and Anders and has been playing with toys.
+	
+* Rémy wants to update Pali dictionary. He has ambitious plans, but he seems capable so we'll see how things go. He
+	* needs to be sent the latest Pali Text Society html version (Ayya will do this next week)
+	
+* Anders will have a look at SC code and will come to some meetings to see where he can help.      
+
+* Localisation plan will be looked at after the newly proofread files have been handled. 
+
+* Collaborating with Buddhist Digital Resource Centre: 
+	* They have some interesting complimentary features to explore.
+	* They have many digitized Tibetan texts (that Ven. Dhammadinna is currently correcting) that it would be good to have on SC. 
+	* Questions around the specifics of using their material (eg. hosting / using links) to be addressed in due course. 
+	* Focus on Resource Description Framework (RDF) which facilitates making URIs, making data machine readable. 
+	* Elie from BDRC will make an example file within a month and we will see where to go from there.
+	* Nothing to do for now. 
+
+
+* Polymer 3
+	* Others report reduced site by half by updating, so potential for big performance improvements. 
+	* Of key relevance for SC is the integration of material design elements built with LitElement.
+	* Following Alfred's work on Learn Pali (see below) which is familiarising him with Polymer 3, he may be in a position to gradually replace polymer with LitElements on SC.
+	* Ayya will contact Kuba to see if he's available for a couple of week hire to handle Polymer 3 upgrades.
+	* Alternatively, we can check if Hubert is available for a couple of weeks.      
+
+* Proofing finalized
+
+	* Yippee!
+
+* SC party in SL
+
+	* Everyone is invited, but be warned, SL is horribly hot atm.
+
+* SC HQ in Syd?
+
+	* Some of Bhante's supporters may get him a place in Sydney which could potentially serve as a HQ. 
+
+* Pali flash cards
+
+	* Alfred has been working on the secret project [Learn Pali](https://flamboyant-kepler-262165.netlify.com/) with W&W's Stu so as to get familiar with the lastest Polymer standards. 
+
+* Sentry IO
+
+	* We're getting a lot of error messages (many from IE, Opera and mobile browsers); there is a 10,000 limit with the free plan. 
+	* Blake will spend one day installing Sentry onto the SC server after which we can review. 
+
+<br>
+
+# 3 May 2018
+
+(Attendees: Bhante, Blake, Alfred)
+
+1. Blake updated us on his work with Pootle and especialy getting google results via rendertron
+
+2. We also talked about a few minor styling issues, such as the verses not being centered
+
+3. Setting up projects on Pootle for Indonesian and Portuguese translations of the nikayas
+
+4. Alfred wanted a project to get started with, so I suggested the flash cards app which I shared yesterday: https://github.com/Polymer/pwa-starter-kit/wiki. He’ll look at getting this working with Pali.
+
+<br>
+
+#### 04/18
+
+
+
+# 26 April 2018
+
+* Getting translators working on pootle as well as updating PC texts are high priorities; and should now be feasible. 
+
+* Blake is continuing to work on the GPR
+
+* Blake presented a localisation plan (to be updated on GitHub by Aminah) which can be reviewed over the week and discussed at the next meeting. 
+	* Some is already coded, some yet to be done.   
+
+* Backup pootle server is being set up. 
+
+* Ayya has been working on menu structures and will take all remaining related issues from Blake (& consolidated tickets where there is overlap). 
+
+* Aminah will look for issue duplication so as to try and clear out unnecessary tickets
+	* the hope is to move towards clearer task board that allows everyone to know what's going on / what to do, rather than just being a dump for stuff. 
+
+* Bhante's weekly update strategy (above) was agreed by in principle with the amendments:
+	* if there are any critical bugs the update will be delayed
+	* all (Bhante, Ayya & Blake) will need to sign-off before the weekly updates are made (Aminah will set up a dedicated Stride room exclusively to record sign-offs) 
+
+* The Roadmap sketched last week (see 21/04/18 summary below) is just a loose outline to be refined in due course
+
+<br>
+
+# 21 April 2018
+
+(Attendees: Bhante, Aminah, Alfred)
+
+* We identified there are four main activity types involved in maintaining the site:
+		1. bug fixing
+		2. ongoing updates: adding texts/translations etc. 
+		3. planned upgrade (larger thematic units - epics, in agile speak)
+		4. "Gift basket" items (stuff---smaller improvements, 'nicetohave' idea dev. etc.---that can be leisurely picked up when time allows / fancy inclines.)
+
+* Building on this, we sketched out key items on the map for the coming year. Of course, estimates for how long things will end up taking are a stab in the dark, but the following should at least be meaty chunks to give some shape to the year:
+		1. finishing off the Great Pootle Rebake & getting translation flow working well (imminent)
+		2. clearing bugs off the board (following GPR, see more below)
+		3. Polymer 3 upgrade 
+			* perhaps a month's work (but an allowance of 3 months pencilled in)
+			* potential for coinciding with Kuba becoming available, so if poss. he'll be engaged to help out then as he has more expertises in that area.
+		4. Search improvements
+		5. Print pipeline (September-ish/towards the end of the year)
+		6. Support audio books (after print)
+
+* Additionally, the possibility of engaging an accessibility expert to conduct a detailed review of the site towards the end of the year / after the Polymer 3 update was raised (an idea resulting from considering the complexity involved in GitHub issue [#845](https://github.com/suttacentral/suttacentral/issues/845)).
+
+Strictly speaking, I've misrepresented our discussion of roadmap point 1 as the translation workflow aspect actually followed the bug clear out, but it's all yet to be seen precisely how things are negotiated. At any rate, we looked a little more closely at planning for the immediate period after the GPR and threw a bunch of current bugs into a GitHub milestone with the hope of 1) clearing out the board a little 2) experimenting to see how useful the milestone feature is for our team.
+
+[The "Exterminate!" milestone](https://github.com/suttacentral/suttacentral/labels/Type:%20bug#boards?milestones=Exterminate!%23&repos=118462768,13974045,14007694,68217362,102110897,46918383,110820747,100486885,89286697,123129073) has 20 issues. We had the loose idea that this milestone would last about a fortnight, but it would be great if the devs could have a look at it and see how realistic they thing that is, as well as assign themselves any tasks they'd like to get started with (whenever we actually get going with it). Any other feedback would be greatly appreciated, too, and of course we'll cover it in the next weekly. 
+
+As an aside, Firefox bugs mostly haven't been included, to wait and see if they get sorted with the updates. OS bugs also haven't been included as we currently don't have anyone to test with. The suggestion of looking for someone to to test on OS was raised. Thoughts?
+
+Following the meeting, I updated the ZenHub board to reflect our discussion and hopefully make it slightly less like an overwhelming pile of stuff. I've:
+
+* Added a new "New Issues" pipeline where issues will be added by default - a dump of incoming whatever. 
+* Converted the "Queued" pipeline to a slightly more orderly and manageable list of things we're directly planning to get on with. 
+* As per the ZenHub design "Queued" is ordered, top first, by priority (and sort of anticipated chronology), and now gives a rough, embryonic expression of roadmap set out above. Naturally, it accommodates great flexibility in terms of selecting whatever issues whoever needs to/fancies work/ing on next.
