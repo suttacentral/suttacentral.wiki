@@ -46,11 +46,11 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 
 * Bhante will have a meeting with BDRC's Elie next week and discuss basic set up. 
 
-* Translations teams
+* Translation teams:
 
 	* Indonesian translators have started work.
 	* Portuguese are in discussions and will be starting soon.
-	* will meet with Chinese on Wed. 
+	* Bhante will meet with the 3 Singaporeans interested in doing Chinese translation on Wed 27th. 
 
 * A moderator meeting will be set up. 
 
