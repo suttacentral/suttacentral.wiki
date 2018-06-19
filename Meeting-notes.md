@@ -1,18 +1,62 @@
 ## Meeting notes
-This is a record of SC dev team meeting notes beginning from 21 April 2018. Links to the most recent five meeting summaries are listed below in descending order. For anything earlier, month-year references can be added to the URL (eg. `#0618`) to jump to the general vicinity (if meetings were had during that month). Naturally, `ctrl+f` can be used to look for something specific. 
+This is a record of SC dev team meeting notes beginning from 21 April 2018. Links to the most recent six meeting summaries are listed below in descending order. For anything earlier, month-year references can be added to the URL (eg. `#0618`) to jump to the general vicinity (if meetings were had during that month). Naturally, `ctrl+f` can be used to look for something specific. 
 
-[14 Jun 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#6-jun-2018)<br>
-[6 Jun 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#6-jun-2018)<br>
+[19 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#19-june-2018)<br>
+[14 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#14-june-2018)<br>
+[06 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#06-june-2018)<br>
 [17 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#17-may-2018)<br>
-[3 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#3-may-2018)<br>
+[03 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#03-may-2018)<br>
 [26 April 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#26-april-2018)
 
 <br>
 
 #### 06/18
 
+# 19 June 2018
 
-# 14 Jun 2018
+* Go around:
+
+	* Blake has created a [translations repo](https://github.com/suttacentral/translation) as a storage for Pootle texts, managed by Pootle and has worked out most Pootle issues. 
+		
+	* Questions over .po & .pot files, Cullavagga reference numbers
+	
+		* changes to source texts should go through templates.
+		
+		* pot files are the basic source of everything for everything (essentially identical to the po file without the text), but as a temporary measure ref numbers (/everything) goes into the .po files as a comment. 
+		
+		* review [manuscripts.csv](https://github.com/suttacentral/legacy-suttacentral-data/blob/master/table/manuscripts.csv) and [pali_concord.csv](https://github.com/suttacentral/legacy-suttacentral-data/blob/master/table/pali_concord.csv).
+		
+	* Ayya Vimala will meet Ven Sunyo and get him set up for transcribing Hinuber Nepalese Cullavagga fragment ([#1025](https://github.com/suttacentral/suttacentral/issues/1025)).
+	
+	* Ayya will find out the correct ['m̄' character](https://en.wikipedia.org/wiki/Template:Macron).
+	
+	* Bhante has been working on the Cullavagga project ([#1050](https://github.com/suttacentral/suttacentral/issues/1050)) and has set up a (personal) [repo](https://github.com/sujato/cullavagga) which include the initial project proposal. 
+	
+	* Bhante has been writing intros to the Nikayas. 
+	
+	* The "Queued" column has been cleared of "Exterminate!" bugs (remaining issues probably won't be handled until a dev is hired) to keep it for the very next most immediate things ready to be pulled into "In Progress" and help see the board is fairly representative of where things are at.   
+
+
+* Notes from the Vinaya pootalisation meeting with Ajahn Brahmali ([see #1044](https://github.com/suttacentral/suttacentral/issues/1044)):
+
+	* AB will send Ayya PC 51 to add to Pootle and get some experience of the process.
+	* Ven. Kathrin, or Ven. Sunyo will be asked if they are willing to work on the rest of the files.
+	* Ayya will also segment and ask Blake to upload the Khandhakas so AB can continue Cullavagga translation directly in Pootle.
+	* AB wants all of this done before the vassa so he can start working on it.
+
+* Bhante will have a meeting with BDRC's Elie next week and discuss basic set up. 
+
+* Translations teams
+
+	* Indonesian translators have started work.
+	* Portuguese are in discussions and will be starting soon.
+	* will meet with Chinese on Wed. 
+
+* A moderator meeting will be set up. 
+
+<br>
+
+# 14 June 2018
 
 * Go around
 	
@@ -33,7 +77,7 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 
 	* Deferred until Ayya & Bhante have more time.
 
-* [Cullavagga project](https://github.com/sujato/drafts/blob/master/cullavagga/dpcv-project.md) ([Hinuber fragment transcription](https://github.com/suttacentral/suttacentral/issues/1025))
+* Cullavagga project (also see [Hinuber fragment transcription](https://github.com/suttacentral/suttacentral/issues/1025))
 
 	* Bhante spoke to Mark Allen and he is happy to support the project with eg. carbon dating (& securing funding). Mark also highlighted that Dhammakaya have scanned manuscript and likely have thousands of images, but they are not available anywhere and it might be worth looking into. 
 
@@ -56,7 +100,7 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 
 <br>
 
-# 6 Jun 2018
+# 06 June 2018
 
 * Follow-up / outstanding items:
 
@@ -157,7 +201,7 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 
 <br>
 
-# 3 May 2018
+# 03 May 2018
 
 (Attendees: Bhante, Blake, Alfred)
 
