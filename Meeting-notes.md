@@ -1,16 +1,58 @@
 ## Meeting notes
 This is a record of SC dev team meeting notes beginning from 21 April 2018. Links to the most recent six meeting summaries are listed below in descending order. For anything earlier, month-year references can be added to the URL (eg. `#0618`) to jump to the general vicinity (if meetings were had during that month). Naturally, `ctrl+f` can be used to look for something specific. 
 
+[28 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#28-june-2018)<br>
 [19 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#19-june-2018)<br>
 [14 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#14-june-2018)<br>
 [06 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#06-june-2018)<br>
 [17 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#17-may-2018)<br>
 [03 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#03-may-2018)<br>
-[26 April 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#26-april-2018)
+
+
+
+
+#### 06/18
+
+# 28 June 2018
+(Joined by [BDRC](https://www.tbrc.org/)'s Elie)
+
+* RDF ([#1028](https://github.com/suttacentral/suttacentral/issues/1028))
+
+	* One of BDRC's main hopes is to give the hard work they've done on constructing an [ontology](http://purl.bdrc.io/ontology/) ([also see](https://github.com/BuddhistDigitalResourceCenter/owl-schema)) to other projects.
+	
+	* The key ideas is that when different parties use a standard dataset a more powerful resource is available for everyone / the whole field. 
+	
+	* RDF-ifying SC data would be a huge, complex project and it is best to start by picking off low-hanging fruit, perhaps finding a way to export a few data fields into rdf.
+	
+	* RDF helps show relationships, but there is an amount of subjectivity in categorisation (worth bearing in mind esp. with regards to eg. determining sutta parallels).
+	
+	* BDRC use 2 letter language codes (and follow [BCP 47 guidelines](https://tools.ietf.org/html/bcp47)) while SC uses 3 letter lang. codes ([using ISO 639-3](https://en.wikipedia.org/wiki/ISO_639-3) to cover ancient languages).
+	
+		* Compatibility / harmonising conventions needs to be looked into (see [BDCR's lang tag conventions](https://github.com/BuddhistDigitalResourceCenter/owl-schema/blob/master/lang-tags.md))
+	
+	* **Plan for application:**
+		
+		* initial method suggestion: create RDF files by hand > upload on git repository > php script to update the files everyday
+		
+		* Create simple RDF .ttl ([Turtle](https://en.wikipedia.org/wiki/Turtle_(syntax))) files for Bhante's translations as a pilot (just using a few basic categories such as author, date, copyright, etc.)
+		
+		* Check if Anders (in Perth) is interested in working on this.
+
+* Go around:
+
+	* Pootle has been decoupled from docker compose / the production server so as to avoid a bunch of problems with interaction.
+	
+	* For now files from Ayya Vimila / Aj. Brahmali's work on the Bhikkhu Vibhaṅga should be forwarded to Blake, but working directly on Pootle should be okay once it's been streamlined.  
+	
+	* Bhante has been cleaning notes on Mahasangiti data (see: [Note on notes](https://github.com/sujato/drafts/tree/master/ms-notes-all)). 99 details need to be corrected in Pali text & .po files. 
+
+* Work on a Chinese site localisation has started and two new members have joined the (Singapore based) translation team (their details need to be updated).
+
+	* The other translators mentioned in previous meetings are yet to be followed up. 
+ 
 
 <br>
 
-#### 06/18
 
 # 19 June 2018
 
@@ -84,7 +126,7 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 	* Ven Sunyo will help do transcription of Hinuber text while in Holland.
 
 
-* [BDRC metadata proposal](https://github.com/suttacentral/suttacentral/issues/1028)
+* [RDF metadata proposal](https://github.com/suttacentral/suttacentral/issues/1028)
 
 	* metadata structure will be inherited from BDRC
 	
