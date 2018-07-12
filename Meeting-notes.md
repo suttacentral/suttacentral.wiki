@@ -1,15 +1,103 @@
 ## Meeting notes
 This is a record of SC dev team meeting notes beginning from 21 April 2018. Links to the most recent six meeting summaries are listed below in descending order. For anything earlier, month-year references can be added to the URL (eg. `#0618`) to jump to the general vicinity (if meetings were had during that month). Naturally, `ctrl+f` can be used to look for something specific. 
 
+[12 July 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#12-july-2018)<br>
 [28 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#28-june-2018)<br>
 [19 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#19-june-2018)<br>
 [14 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#14-june-2018)<br>
 [06 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#06-june-2018)<br>
 [17 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#17-may-2018)<br>
-[03 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#03-may-2018)<br>
 
 
 
+
+
+#### 07/18
+
+# 12 July 2018
+
+* Go Around
+
+	* Pootle has been separated from the rest of the server to avoid any unintended effects arising from the Wednesday weekly updates.
+	
+	* Focus is now back on getting localisation working (too much coupling is a major hindrance to making an elegant scheme).
+	
+	* Bhante will create a GitHub issue for doing a test to see how well localisations export to the UE (on staging)
+	
+	* Aminah will explore team calendar options that will can help to coordinate all core & subgroup (eg. translator teams) activity/meetings. 
+	
+	
+* Follow-up / outstanding items
+
+	* Dev hire:
+		
+		* Bhante will get an update on financial position from Deepika ahead of meeting with STX Next after Jose returns on the 20th
+		
+		* Kuba will be available for 20hrs a week (if contractual restrictions are waived). Hubert's availability (as a dev, or mentor for another fulltime dev) will known after the 14th.
+		
+		* Bhante & Aminah will meet to look at GitHub issues that can be packaged into a proposed task list. 
+		
+	* Bhante has been in contact with Anders regarding working on RDF ([#1028](https://github.com/suttacentral/suttacentral/issues/1028)) and he is interested and will get back re his availability.  
+	
+	* Segmented text references ([#1056](https://github.com/suttacentral/suttacentral/issues/1056)) & systematic reference proposal ([#1055](https://github.com/suttacentral/suttacentral/issues/1055))
+	
+		* Stand-off references should be used for the notes and variant readings of segmented texts (and perhaps stand-off properties can be used for the markup, as well).
+		
+		* Currently the variants in Pootle is useful by the HTML markup is not.    
+		
+		* Ideally, the text file should only contain the text which can be added to Pootle with the various Pootle metadata associated with it (including variant readings and so on) so that the data can be filtered as needed in different contexts. 
+		
+		* Eg. a text file would be like [this pure text file](https://github.com/sujato/bendall-cv/blob/master/bendall-cv-sanitized.txt) and everything else would be coordinated by line number (giving the segment ID, message context in Pootle etc.). 
+		
+		* Details of implementation need to be worked out.
+		
+		* Could possibly be assigned to the frontend dev if there is time leftover.
+		
+	* Epub cover: Bhante has sent himself a email to remind *and* pinned it! 
+	
+	* A method for working with translator teams needs to be developed. Initial thoughts include having a team leader coordinate things within a team, have internal weekly meetings (as well as occasional cross translation teams meetings) and keeping all activity held in one common SC calendar to help everyone know what's going on.   
+		   
+
+* Cullavagga manuscript update ([#1025](https://github.com/suttacentral/suttacentral/issues/1025))
+
+	* Ven Vimala & Ven. Sunyo have produced two transcriptions which have now been resolved into one file: https://github.com/sujato/bendall-cv
+	
+	* Ven Vimala has also produced some high quality digital scans. 
+	
+		* [imgbot](https://github.com/marketplace/imgbot) should be installed on to GitHub so as to try to keep file sizes down (alternatively, files may be hosted elsewhere, but the preference is to keep everything within the GitHub ecosystem).
+		
+	* Bhante has spoken with Heshan in Colombo, Sri Lanka and is happy to do IT support (visiting the various departments helping the team working on the project with technical issues).
+	
+	* Bhante & Deepika will look for a project coordinator in Colombo.
+	
+	* Within the next couple of weeks Bhante aims to submit the proposal to the relevant departments in Sri Lanka and plans to visit Colombo in November.  
+	
+	* It would be good to produce a trail comparison between the two versions of the Cullavagga should the differences.    
+	
+	* Ven Vimala has started looking at segmenting the Cullavagga and the message contexts that need to be added to it. It is a big job and a volunteer will be sought (See (D&D call out)[https://discourse.suttacentral.net/t/looking-for-volunteers-for-coding-khandhaka/9986]. Also, a monk at Bodhinyana may be able to help)
+
+* Audio Update
+	
+	* There's been contact with audtip.org & paliaudio.com (see [here](https://discourse.suttacentral.net/t/audtip-org-kn-snp-pali-english-being-recorded-english-needs-proof-listening/9581/55) and [here](https://discourse.suttacentral.net/t/audio-support-on-suttacentral-audtip-org-paliaudio-com/9970/1)); both are actively adding recordings of suttas to their websites and are happy to work with SC so there are promising signs for audio support ([#961](https://github.com/suttacentral/suttacentral/issues/961)) being added to SC eventually.
+	
+	* Bhante has beeen in contact with Sol Hanna who has been doing podcasting for BSWA and would be happy to coordinate, or advise a SC podcast effort.
+
+* I18n teams update
+	
+	* Both the Chinese and Indonesian teams are working, but the Portuguese team seems to be a bit stuck so follow-up is needed.
+	
+	* Once these teams have settled into a working rhythm we can start actively looking for other teams in other languages.
+	
+* AOB
+
+	* Bhikkhu Vibhaṅga upto Pācittiya 50 message context update didn't work: import/export only works for message strings and ignores message context as it is not recognised. Message contexts and IDs have to be updated separately. It is fairly non-trivial. All such files should be sent to Blake for update. 
+	
+	* Ven Vimala received lots of files that need to be coded and uploaded.
+	
+	* Ven Nibbuto will be working with Hindi texts that were typed up but as of yet have not been uploaded.
+	
+
+<br>
 
 #### 06/18
 
