@@ -1,18 +1,39 @@
 ## Meeting notes
 This is a record of SC dev team meeting notes beginning from 21 April 2018. Links to the most recent six meeting summaries are listed below in descending order. For anything earlier, month-year references can be added to the URL (eg. `#0618`) to jump to the general vicinity (if meetings were had during that month). Naturally, `ctrl+f` can be used to look for something specific. 
 
+[26 July 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#26-july-2018)<br>
 [12 July 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#12-july-2018)<br>
 [28 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#28-june-2018)<br>
 [19 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#19-june-2018)<br>
 [14 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#14-june-2018)<br>
 [06 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#06-june-2018)<br>
-[17 May 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#17-may-2018)<br>
-
-
 
 
 
 #### 07/18
+
+# 26 July 2018
+
+* The work on Pootle is more or less done for now (until an excepted update). Everything seems to be working smoothly. Blake will add documentation. 
+
+* Viyana Pootalisation is moving forward with the segmenting of CullaVagga [#1041](https://github.com/suttacentral/suttacentral/issues/1041). Two volunteers are working on Khandhakas.
+
+* Bhante will be speaking with a fellow in Colombo who will hopefully be project manager for the Cullavagga project [#1050](https://github.com/suttacentral/suttacentral/issues/1050)
+
+* We will hire a frontend dev from STX NEXT (as well as a part-time tester and anyone else needed on an ad hoc basis). Bhante will arrange this with Jose, and there will be a roughly two week time frame. To do:
+
+	* Refine the dev's workload
+	
+	* Decide how to work as a team (initial idea is to have two weekly meetings at 8:00GMT)
+	
+	* Figure out on-boarding process.
+	
+* Immediate horizon: Blake will look at Bhante's Epub cover, do some bug fixing and start to look at search improvements. 
+
+ 
+
+<br>
+
 
 # 12 July 2018
 
