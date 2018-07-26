@@ -405,14 +405,14 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 		4. "Gift basket" items (stuff---smaller improvements, 'nicetohave' idea dev. etc.---that can be leisurely picked up when time allows / fancy inclines.)
 
 * Building on this, we sketched out key items on the map for the coming year. Of course, estimates for how long things will end up taking are a stab in the dark, but the following should at least be meaty chunks to give some shape to the year:
-		1. finishing off the Great Pootle Rebake & getting translation flow working well (imminent)
-		2. clearing bugs off the board (following GPR, see more below)
-		3. Polymer 3 upgrade 
-			* perhaps a month's work (but an allowance of 3 months pencilled in)
-			* potential for coinciding with Kuba becoming available, so if poss. he'll be engaged to help out then as he has more expertises in that area.
-		4. Search improvements
-		5. Print pipeline (September-ish/towards the end of the year)
-		6. Support audio books (after print)
+	1. finishing off the Great Pootle Rebake & getting translation flow working well (imminent)
+	2. clearing bugs off the board (following GPR, see more below)
+	3. Polymer 3 upgrade 
+		* perhaps a month's work (but an allowance of 3 months pencilled in)
+		* potential for coinciding with Kuba becoming available, so if poss. he'll be engaged to help out then as he has more expertises in that area.
+	4. Search improvements
+	5. Print pipeline (September-ish/towards the end of the year)
+	6. Support audio books (after print)
 
 * Additionally, the possibility of engaging an accessibility expert to conduct a detailed review of the site towards the end of the year / after the Polymer 3 update was raised (an idea resulting from considering the complexity involved in GitHub issue [#845](https://github.com/suttacentral/suttacentral/issues/845)).
 
