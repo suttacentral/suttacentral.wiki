@@ -43,7 +43,7 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 	
 	* Focus is now back on getting localisation working (too much coupling is a major hindrance to making an elegant scheme).
 	
-	* Bhante will create a GitHub issue for doing a test to see how well localisations export to the UE (on staging)
+	* Bhante will create a GitHub issue for doing a test to see how well localisations export to the UI (on staging)
 	
 	* Aminah will explore team calendar options that will can help to coordinate all core & subgroup (eg. translator teams) activity/meetings. 
 	
@@ -95,7 +95,7 @@ This is a record of SC dev team meeting notes beginning from 21 April 2018. Link
 	
 	* It would be good to produce a trail comparison between the two versions of the Cullavagga should the differences.    
 	
-	* Ven Vimala has started looking at segmenting the Cullavagga and the message contexts that need to be added to it. It is a big job and a volunteer will be sought (See (D&D call out)[https://discourse.suttacentral.net/t/looking-for-volunteers-for-coding-khandhaka/9986]. Also, a monk at Bodhinyana may be able to help)
+	* Ven Vimala has started looking at segmenting the Cullavagga and the message contexts that need to be added to it. It is a big job and a volunteer will be sought (See [D&D call out](https://discourse.suttacentral.net/t/looking-for-volunteers-for-coding-khandhaka/9986). Also, a monk at Bodhinyana may be able to help)
 
 * Audio Update
 	
