@@ -1,13 +1,30 @@
 ## Meeting notes
 This is a record of SC dev team meeting notes beginning from 21 April 2018. Links to the most recent six meeting summaries are listed below in descending order. For anything earlier, month-year references can be added to the URL (eg. `#0618`) to jump to the general vicinity (if meetings were had during that month). Naturally, `ctrl+f` can be used to look for something specific. 
 
+[09 August 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#09-August-2018-upgrade-roadmap)<br>
 [26 July 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#26-july-2018)<br>
 [12 July 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#12-july-2018)<br>
 [28 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#28-june-2018)<br>
 [19 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#19-june-2018)<br>
 [14 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#14-june-2018)<br>
-[06 June 2018](https://github.com/suttacentral/suttacentral/wiki/meeting-notes/#06-june-2018)<br>
 
+
+
+
+#### 08/18
+
+# 09 August 2018: Upgrade Roadmap
+
+* Bhante's [SuttaCentral Upgrade Roadmap 2018](https://github.com/suttacentral/suttacentral/issues/1091) was reviewed in conjunction with the suttacentral ZenHub board to start organising the work to be done by the new dev hire
+
+* Three (strictly sequential) milestones have been created corresponding to the key stages of the roadmap in which epics and issues have been grouped: 
+	* [Core 4](https://github.com/suttacentral/suttacentral/milestone/4) 
+	* [Wackamole](https://github.com/suttacentral/suttacentral/milestone/2) (bug fixing)
+	* [Cool New Stuff](https://github.com/suttacentral/suttacentral/milestone/3) 
+
+
+
+<br>
 
 
 #### 07/18
