@@ -4,6 +4,8 @@ https://pootle.suttacentral.net/templates/site-localization/
 
 Some of these are essential for site functionality, others are more in the way of extra resources and helpers. So we can split these up into two lists, one required for launching that language, one nice-to-have. If any translations are missing they will fall back to English.
 
+The number of pages is a bit misleading, as the ones under Nice To Have are typically much longer.
+
 ## Required for launch
 
 - sc-donate-now-page
