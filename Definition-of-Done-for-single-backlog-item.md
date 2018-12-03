@@ -2,7 +2,7 @@ This is the first and the most basic level, where we check compliance with the i
 * Produced code for presumed functionalities
 * Assumptions of User Story met
 * Project builds without errors
-* Peer Code Review performed
+* Peer Code Review performed/ pull request approved x2 ??
 * Unit tests written and passing??
 * Project deployed on the stage environment identical to production platform
 * Tests on devices/browsers listed in the project assumptions passed
