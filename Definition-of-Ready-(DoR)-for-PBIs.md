@@ -10,3 +10,4 @@ Definition of Ready for SC Team:
 * Acceptance criteria are clear and testable.
 * Performance criteria, if any, are defined and testable
 * Scrum team understands how to demonstrate the PBI at the sprint review.
+* (Bugs)
