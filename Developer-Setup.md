@@ -1,4 +1,5 @@
-# OUTDATED!!! Please use [README](https://github.com/suttacentral/next-sc#11-running-the-project) instead.
+# GUYS, maybe You would like to update this???
+OUTDATED!!! Please use [README](https://github.com/suttacentral/next-sc#11-running-the-project) instead.
 
 ## Install a python environment
 
