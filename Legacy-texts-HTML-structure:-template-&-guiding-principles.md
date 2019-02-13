@@ -1,5 +1,3 @@
-# Legacy texts HTML structure: template & guiding principles
-
 - [Templates](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#templates)
   - [Single sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#for-a-single-sutta)
   - [Vagga-sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#for-a-vagga-sutta)
