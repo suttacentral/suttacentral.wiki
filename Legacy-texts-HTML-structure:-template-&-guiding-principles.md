@@ -3,7 +3,7 @@
   - [Vagga-sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#for-a-vagga-sutta)
 - [Guiding principles](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#guiding-principles)
   - [Structure our HTML such that it assumes remixing is likely](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#structure-our-html-such-that-it-assumes-remixing-is-likely)
-  - [In text pages, every `<article>` is a sutta, and no `<section>` is a sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#in-text-pages,-every-article-is-a-sutta,-and-no-section-is-a-sutta)
+  - [In text pages, every `<article>` is a sutta, and no `<section>` is a sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#in-text-pages-every-article-is-a-sutta-and-no-section-is-a-sutta)
   - [Every `<section>` represents some level in the Tipitaka hierarchy.](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#every-section-represents-some-level-in-the-tipitaka-hierarchy)
   - [Every `<section>` corresponds exactly with an item in the sidebar](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#every-section-corresponds-exactly-with-an-item-in-the-sidebar)
   - [`<hX>` elements represent the local hierarchy of the page](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#hx-elements-represent-the-local-hierarchy-of-the-page)
