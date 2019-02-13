@@ -9,7 +9,7 @@
   - [Every `<section>` represents some level in the Tipitaka hierarchy.](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#every-section-represents-some-level-in-the-tipitaka-hierarchy)
   - [Every `<section>` corresponds exactly with an item in the sidebar](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#every-section-corresponds-exactly-with-an-item-in-the-sidebar)
   - [`<hX>` elements represent the local hierarchy of the page](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#hx-elements-represent-the-local-hierarchy-of-the-page)
-  - [Use classes (not IDs), with values in Pali, for all supertitle structural info](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#use-classes-not-ids-with-values-in-pali-for-all-supertitle-structural-info)
+  - [Use `class` (not `id`), with values in Pali, for all supertitle structural info](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#use-class-not-id-with-values-in-pali-for-all-supertitle-structural-info)
   - [Things that are the thing are just named as the thing, but things that label the thing are named both as the thing and as the title of the thing](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#things-that-are-the-thing-are-just-named-as-the-thing-but-things-that-label-the-thing-are-named-both-as-the-thing-and-as-the-title-of-the-thing)
   - [all `id` attributes are UIDs](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#all-id-attributes-are-uids)
 
@@ -137,7 +137,7 @@ So **we should have only one `<h1>` per page**. Normally this is a sutta title, 
 
 <br>
 
-### Use classes (not ids), with values in Pali, for all supertitle structural info
+### Use `class` (not `id`), with values in Pali, for all supertitle structural info
 
 As intimated above, there is a correspondence between the section levels found in text files and the sidebar. Further, there is a correspondence with the supertitles, especially in light of [plans to markup up navigation in supertitles for segmented texts](https://github.com/suttacentral/suttacentral/issues/1322).
 
