@@ -24,7 +24,7 @@ Here I will document the process so it can be standardized and referred back to,
 
 - Create `flac` files on Audacity.
 - Apply noise reduction and compression.
-- Use [Aeneas](https://www.readbeyond.it/aeneas/) to create JSON timing map for segments. (Example 
+- Use [Aeneas](https://www.readbeyond.it/aeneas/) to create JSON timing map for segments.
 - Segment `flac` files based on JSON map (for web).
 - Compress both full and segmented files to `opus` with matroska or ogg container.
 
