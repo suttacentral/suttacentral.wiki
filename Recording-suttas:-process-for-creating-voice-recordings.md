@@ -31,6 +31,8 @@ Here I will document the process so it can be standardized and referred back to,
 ### Preservation
 
 - Maintain archive of both `flac` and compressed files.
+- Keep local copies and online, eg. internet archive.
+- Determine ideal source of long-term storage online—maybe serve from internet archive?
 
 ### Naming
 
