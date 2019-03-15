@@ -26,15 +26,18 @@ Here I will document the process so it can be standardized and referred back to,
 - Apply noise reduction and compression.
 - Use [Aeneas](https://www.readbeyond.it/aeneas/) to create JSON timing map for segments.
 - Segment `flac` files based on JSON map (for web).
-- Compress both full and segmented files to `opus` with matroska or ogg container.
+- Convert both full and segmented files to `opus` with `mka` (matroska) or `ogg` container.
 
 ### Preservation
 
-- Maintain archive of both `flac` and compressed files.
-- Keep local copies and online, eg. internet archive.
+- Maintain archive of:
+  1. raw `flac` files (whole), and
+  2. processed `opus` files (whole and segmented).
+- Keep multiple copies locally and and online, eg. internet archive.
 - Determine ideal source of long-term storage online—maybe serve from internet archive?
 
 ### Naming
 
+- File names should be fully explicit, i.e. don’t rely on folders.
 - File names follow: language iso/author/sutta number, eg. `en/sujato/mn1`
 - Separate segment numbers with colon, eg. `en/sujato/sn1.1:1`
