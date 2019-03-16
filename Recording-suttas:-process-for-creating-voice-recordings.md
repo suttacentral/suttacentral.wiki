@@ -39,5 +39,5 @@ Here I will document the process so it can be standardized and referred back to,
 ### Naming
 
 - File names should be fully explicit, i.e. don’t rely on folders.
-- File names follow: language iso/author/sutta number, eg. `en/sujato/mn1`
-- Separate segment numbers with colon, eg. `en/sujato/sn1.1:1`
+- File names follow: language iso/author/reader/sutta number, eg. `en/sujato/mn1`
+- Separate segment numbers with colon, eg. `en/sujato/sujato/sn1.1:1`
