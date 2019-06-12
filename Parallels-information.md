@@ -253,5 +253,4 @@ Notation in the json files is not just for entire suttas, but also for parts the
 
 `"parallels": ["ja539#127","thag1.97","thag16.7#vns862"]`
 
-So the first item here means paragraph 127 in ja539 is parallel to the whole of sutta thag1.97 and to verse number 862 in thag16.7. Note that verse numbers are not defined in all texts, that is why paragraph numbers are sometimes also used for verses. Paragraph numbers however are more universal: all texts have paragraph numbers.
-These paragraph or verse numbers can be found in all types of suttas as mentioned above.
+So the first item here means paragraph 127 in ja539 is parallel to the whole of sutta thag1.97 and to verse number 862 in thag16.7. Note that verse numbers are not defined in all texts. As paragraph numbers are given in the most parallel texts sometimes they are used for verses. These paragraph or verse numbers can be found in all types of suttas as mentioned above.
