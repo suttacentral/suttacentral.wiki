@@ -65,7 +65,7 @@ And the same is true for the other items in the list.
 
 ### Resembling parallels
 
-Resembling parallels are a bit more complicated. They indicate that texts are comparable, which can also mean that they are partially the same but not entirely. The relationship is not reversed. In most cases it can be implied that if A is a resembling parallels of B, B is also a resembling parallel of A, but not all. Therefore we have to have a different notation. So to add resembling parallels to our list we add a `~` in front.
+Resembling parallels are a bit more complicated. They indicate that texts are comparable texts (similar text but with different wording) or texts which are partially the same but not entirely. The relationship is not reversed. In most cases it can be implied that if A is a resembling parallels of B, B is also a resembling parallel of A, but not all. Therefore we have to have a different notation. So to add resembling parallels to our list we add a `~` in front.
 
 `"parallels": ["dn1","da21","sht-sutta16","t21","up3.050","~sf41","~sf48","~t1548.126","~mn36"]`
 
