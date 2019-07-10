@@ -40,7 +40,7 @@ Of course it is possible to fudge things by changing the function used to genera
 It would also be possible to make 1.1.0 smaller than 1.1 by padding with an infinitesimal value such as 0.0001,
 
 ```
-(1, 1, 0)          1.1.0
+(1, 1, 0)         1.1.0
 (1, 1, 0.0001)    1.1
 ```
 
