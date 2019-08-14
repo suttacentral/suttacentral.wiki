@@ -26,7 +26,7 @@
   <title></title>
 </head>
 <body>
-  <article class="sutta" id="an4.4" lang="en">
+  <article id="an4.4" lang="en">
     <header>
       <p class="nikaya handle">Numbered Discourses</p>
       <p class="nipata handle">The Book of the Fours</p>
@@ -54,7 +54,7 @@
   <title></title>
 </head>
 <body>
-  <section class="vagga" id="an1.21-30" lang="en">
+  <section id="an1.21-30" lang="en">
     <header>
       <p class="nikaya handle">Numbered Discourses</p>
       <p class="nipata handle">The Book of the Ones</p>
