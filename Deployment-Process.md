@@ -67,6 +67,7 @@ make migrate
 ```
 ssh blake@staging
 cd /opt/suttacentral
+sudo git pull
 make rebuild-frontend
 make run-prod-no-logs
 make load-data
