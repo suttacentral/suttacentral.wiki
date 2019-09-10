@@ -35,7 +35,7 @@
       <h1 class="sutta handle">4.4. Maimed (2)</h1>
     </header>
     <p> … </p>
-    <footer class="metaarea">
+    <footer>
       <p>…</p>
     </footer>
   </article>
@@ -68,7 +68,7 @@
       <h2 class="sutta handle" id="an1.22">1.22</h2>
       <p>…</p>
     </article>
-    <footer class="metaarea">
+    <footer>
       <p>…</p>
     </footer>
   </section>
