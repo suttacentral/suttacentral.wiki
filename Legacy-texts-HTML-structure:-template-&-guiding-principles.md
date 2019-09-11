@@ -28,11 +28,11 @@
 <body>
   <article id="an4.4" lang="en">
     <header>
-      <p class="nikaya handle">Numbered Discourses</p>
-      <p class="nipata handle">The Book of the Fours</p>
-      <p class="pannasaka handle">The First Fifty</p>
-      <p class="vagga handle">At Bhaṇḍagāma</p>
-      <h1 class="sutta handle">4.4. Maimed (2)</h1>
+      <p class="nikaya">Numbered Discourses</p>
+      <p class="nipata">The Book of the Fours</p>
+      <p class="pannasaka">The First Fifty</p>
+      <p class="vagga">At Bhaṇḍagāma</p>
+      <h1 class="sutta">4.4. Maimed (2)</h1>
     </header>
     <p> … </p>
     <footer>
@@ -56,16 +56,16 @@
 <body>
   <section id="an1.21-30" lang="en">
     <header>
-      <p class="nikaya handle">Numbered Discourses</p>
-      <p class="nipata handle">The Book of the Ones</p>
-      <h1 class="vagga handle">1.21–30. Useless</h1>
+      <p class="nikaya">Numbered Discourses</p>
+      <p class="nipata">The Book of the Ones</p>
+      <h1 class="vagga">1.21–30. Useless</h1>
     </header>
     <article>
-      <h2 class="sutta handle" id="an1.21">1.21</h2>
+      <h2 class="sutta" id="an1.21">1.21</h2>
       <p>…</p>
     </article>
     <article>
-      <h2 class="sutta handle" id="an1.22">1.22</h2>
+      <h2 class="sutta" id="an1.22">1.22</h2>
       <p>…</p>
     </article>
     <footer>
@@ -157,7 +157,7 @@ It is useful to have a simple way to target all titles, without having to rely o
 
 For `<section>` it is simpler, all `<section>`s have the same tag. Also, a section is the thing itself, i.e. a `<section>` tag includes the content of that section. But a title isn't the thing: it just labels it.
 
-We should label the titles and supertitles by their exact thing (and if we need to relate them we can do that at a higher level), i.e. call a nipata a "nipata" and a samyutta a "samyutta", and where needed for the application, say "a nipata and a samyutta are the same level of the hierarchy". We should further assign the class `handle` for labelling a title or supertitle _as_ a title. [_We'll have to check if this needs disambiguating, maybe "label" or something would be better_]
+We should label the titles and supertitles by their exact thing (and if we need to relate them we can do that at a higher level), i.e. call a nipata a "nipata" and a samyutta a "samyutta", and where needed for the application, say "a nipata and a samyutta are the same level of the hierarchy".
 
 <br>
 
