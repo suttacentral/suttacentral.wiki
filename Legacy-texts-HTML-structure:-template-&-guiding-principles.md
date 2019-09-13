@@ -60,12 +60,12 @@
       <p class="nipata">The Book of the Ones</p>
       <h1 class="vagga">1.21–30. Useless</h1>
     </header>
-    <article>
-      <h2 class="sutta" id="an1.21">1.21</h2>
+    <article id="an1.21">
+      <h2 class="sutta">1.21</h2>
       <p>…</p>
     </article>
-    <article>
-      <h2 class="sutta" id="an1.22">1.22</h2>
+    <article id="an1.22">
+      <h2 class="sutta">1.22</h2>
       <p>…</p>
     </article>
     <footer>
@@ -75,6 +75,27 @@
 </body>
 </html>
 ```
+The following is a complete list of SC's "debaked" vaggasutta suttas (ie. meaningfully split into individual suttas using `<article id="X">` as given in this template):
+
+Anguttara ones and twos (except an1.378-393 and an2.230-279)
+an3.156-162
+an3.163-182
+an11.22-29
+sn12.83-92
+sn12.93-213
+sn23.23-33
+sn23.35-45
+sn33.11-15
+sn33.16-20
+sn33.51-54
+sn35.33-42
+sn35.43-51
+sn43.14-43
+sn45.104-108
+sn45.110-114
+sn45.116-120
+
+
 ## Guiding principles
 
 These HTML templates are based on the following principles. They have also been drafted with consideration of the segmented texts, as the archetypal example, understanding that things get messier with the legacy HTML.
@@ -157,7 +178,9 @@ It is useful to have a simple way to target all titles, without having to rely o
 
 For `<section>` it is simpler, all `<section>`s have the same tag. Also, a section is the thing itself, i.e. a `<section>` tag includes the content of that section. But a title isn't the thing: it just labels it.
 
-We should label the titles and supertitles by their exact thing (and if we need to relate them we can do that at a higher level), i.e. call a nipata a "nipata" and a samyutta a "samyutta", and where needed for the application, say "a nipata and a samyutta are the same level of the hierarchy".
+We should label the titles and supertitles by their exact thing (and if we need to relate them we can do that at a higher level), i.e. call a nipata a "nipata" and a samyutta a "samyutta", and where needed for the application, say "a nipata and a samyutta are the same level of the hierarchy". 
+
+The main point, is simply that we use the same naming system as found in the sidebar, although it should be noted that peyyāla divisions should be assigned `class="vagga"` (N.B. in the anomilous case of the Antara Peyyāla in SN12 the Satthusuttādi and Sikkhāsuttādipeyyālaekādasaka sections can be assigned `class="peyyala"`).
 
 <br>
 
