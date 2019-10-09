@@ -21,18 +21,18 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="author" content="Bhikkhu Sujato">
+  <meta charset='UTF-8'>
+  <meta name='author' content='Bhikkhu Sujato'>
   <title></title>
 </head>
 <body>
-  <article id="an4.4" lang="en">
+  <article id='an4.4' lang='en'>
     <header>
-      <p class="nikaya">Numbered Discourses</p>
-      <p class="nipata">The Book of the Fours</p>
-      <p class="pannasaka">The First Fifty</p>
-      <p class="vagga">At Bhaṇḍagāma</p>
-      <h1 class="sutta">4.4. Maimed (2)</h1>
+      <p class='nikaya'>Numbered Discourses</p>
+      <p class='nipata'>The Book of the Fours</p>
+      <p class='pannasaka'>The First Fifty</p>
+      <p class='vagga'>At Bhaṇḍagāma</p>
+      <h1 class='sutta'>4.4. Maimed (2)</h1>
     </header>
     <p> … </p>
     <footer>
@@ -49,23 +49,23 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="author" content="Bhikkhu Sujato">
+  <meta charset='UTF-8'>
+  <meta name='author' content='Bhikkhu Sujato'>
   <title></title>
 </head>
 <body>
-  <section id="an1.21-30" lang="en">
+  <section id='an1.21-30' lang='en'>
     <header>
-      <p class="nikaya">Numbered Discourses</p>
-      <p class="nipata">The Book of the Ones</p>
-      <h1 class="vagga">1.21–30. Useless</h1>
+      <p class='nikaya'>Numbered Discourses</p>
+      <p class='nipata'>The Book of the Ones</p>
+      <h1 class='vagga'>1.21–30. Useless</h1>
     </header>
-    <article id="an1.21">
-      <h2 class="sutta">1.21</h2>
+    <article id='an1.21'>
+      <h2 class='sutta'>1.21</h2>
       <p>…</p>
     </article>
-    <article id="an1.22">
-      <h2 class="sutta">1.22</h2>
+    <article id='an1.22'>
+      <h2 class='sutta'>1.22</h2>
       <p>…</p>
     </article>
     <footer>
@@ -75,7 +75,7 @@
 </body>
 </html>
 ```
-The following is a complete list of SC's "debaked" vaggasutta suttas (ie. meaningfully split into individual suttas using `<article id="X">` as given in this template):
+The following is a complete list of SC's "debaked" vaggasutta suttas (ie. meaningfully split into individual suttas using `<article id='X'>` as given in this template):
 
 Anguttara ones and twos (except an1.378-393 and an2.230-279)<br>
 an3.156-162<br>
@@ -166,7 +166,7 @@ This gets complicated when considering non-Pali texts, although these typically 
 
 Since these are "kinds" of things, we should use a class rather than an ID for "vagga" etc. Further, all structural classes in supertitles should be in Pali.
 
-[_Note that these terms are typically the last part of the sidebar/suttaplex URL, eg. /an3-dutiyapannasaka would be class="pannasaka". It would probably be better to make these more clearly separate in the URL, i.e. an3-dutiya-pannasaka. We could then make the rule: every `<section>` has a class name that is identical with what follows the final hyphen in the URL.This may not be practical this would be, it's worth investigating anyway._
+[_Note that these terms are typically the last part of the sidebar/suttaplex URL, eg. /an3-dutiyapannasaka would be class='pannasaka'. It would probably be better to make these more clearly separate in the URL, i.e. an3-dutiya-pannasaka. We could then make the rule: every `<section>` has a class name that is identical with what follows the final hyphen in the URL.This may not be practical this would be, it's worth investigating anyway._
 
 _It is also worth mentioning that the concept of "mix-&-match" sections at their different levels is something that is definitely an issue when it comes to EPUBs. There, an entire nikaya is included in what is essentially a single document. In future, we could imagine many different such uses._]
 
@@ -180,7 +180,7 @@ For `<section>` it is simpler, all `<section>`s have the same tag. Also, a secti
 
 We should label the titles and supertitles by their exact thing (and if we need to relate them we can do that at a higher level), i.e. call a nipata a "nipata" and a samyutta a "samyutta", and where needed for the application, say "a nipata and a samyutta are the same level of the hierarchy". 
 
-The main point, is simply that we use the same naming system as found in the sidebar, although it should be noted that peyyāla divisions should be assigned `class="vagga"` (N.B. in the anomilous case of the Antara Peyyāla in SN12 the Satthusuttādi and Sikkhāsuttādipeyyālaekādasaka sections can be assigned `class="peyyala"`).
+The main point, is simply that we use the same naming system as found in the sidebar, although it should be noted that peyyāla divisions should be assigned `class='vagga'` (N.B. in the anomilous case of the Antara Peyyāla in SN12 the Satthusuttādi and Sikkhāsuttādipeyyālaekādasaka sections can be assigned `class='peyyala'`).
 
 <br>
 
