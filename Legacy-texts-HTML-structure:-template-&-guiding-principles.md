@@ -15,6 +15,8 @@
 
 ## Templates
 
+Note that SC uses single quotes (`'`) for attributes across all its HTML.
+
 ### For a single sutta:
 
 ```
