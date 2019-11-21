@@ -8,10 +8,7 @@
   - [Every `<section>` corresponds exactly with an item in the sidebar](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#every-section-corresponds-exactly-with-an-item-in-the-sidebar)
   - [`<hX>` elements represent the local hierarchy of the page](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#hx-elements-represent-the-local-hierarchy-of-the-page)
   - [Use `class` (not `id`), with values in Pali, for all supertitle structural info](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#use-class-not-id-with-values-in-pali-for-all-supertitle-structural-info)
-  - [Things that are the thing are just named as the thing, but things that label the thing are named both as the thing and as the title of the thing](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#things-that-are-the-thing-are-just-named-as-the-thing-but-things-that-label-the-thing-are-named-both-as-the-thing-and-as-the-title-of-the-thing)
   - [All `id` attributes are UIDs](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#all-id-attributes-are-uids)
-
-
 
 ## Templates
 
@@ -80,7 +77,11 @@ Note that SC uses single quotes (`'`) for attributes across all its HTML.
 
 ## Guiding principles
 
-These HTML templates are based on the following principles. They have also been drafted with consideration of the segmented texts, as the archetypal example, understanding that things get messier with the legacy HTML.
+These HTML templates will be applied to *all* texts on SC, including legacy HTML and segmented JSON. The aim is to ensure that we use HTML in the most semantic and appropriate way for our content.
+
+In the segmented texts, the boilerplate will be extracted. Thus the `html` folder in `bilara-data` will start with `<header>` and end with the final close tag of the text, usually `</p>`.
+
+This project was primarily undertaken by Aminah.
 
 ### Structure our HTML such that it assumes remixing is likely
 
