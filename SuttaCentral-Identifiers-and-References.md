@@ -51,5 +51,9 @@ Extended ranges provide a more compact syntax that allows us to rephrase the abo
 
 `an2.1:1.4--2.1`
 
+### Examples
+With the above syntax, we can now express the following in a **SuttaCentral Reference**:
 
+* `an1.10-11` the last sutta in AN1.1-10 as well as the first sutta in AN1.11-20
+* `an1.10:1,an1.11:0.1` the last three segments of AN1.1-10 as well as the first segment of AN1.11-20
 
