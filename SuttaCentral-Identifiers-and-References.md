@@ -12,7 +12,7 @@ Informally, a *SuttaCentral Reference* is simply a list of *SuttaCentral Identif
 * MN1:171.4
 * MN1:171.4, MN1:171.5
 
-### Ranges
+### Simple Ranges
 Although the comma allows us to reference arbitrary collections of segments and documents, it suffers from verbosity. Because of this, we allow ranges in *SuttaCentral References*. Here is a range of documents:
 
 `MN1-2`
