@@ -57,3 +57,6 @@ With the above syntax, we can now express the following in a **SuttaCentral Refe
 * `an1.10-11` the last sutta in AN1.1-10 as well as the first sutta in AN1.11-20
 * `an1.10:1,an1.11:0.1` the last three segments of AN1.1-10 as well as the first segment of AN1.11-20
 
+### Frequently Asked Questions
+
+* **Can I search for a SuttaCentral Reference?** In general, yes. Our intent is to support the referencing and retrieval and display of segments and/or documents referenced. In specific contexts, it might not be possible to display some references with current implementations. Over time this will improve.
