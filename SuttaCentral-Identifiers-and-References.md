@@ -56,6 +56,7 @@ With the above syntax, we can now express the following in a **SuttaCentral Refe
 
 * `an1.10-11` the last sutta in AN1.1-10 as well as the first sutta in AN1.11-20
 * `an1.10:1,an1.11:0.1` the last three segments of AN1.1-10 as well as the first segment of AN1.11-20
+* `an1.1:1.1--an1.5:1.3` all segments from AN1.1:1.1 through AN1.5:1.3, inclusive
 
 ### Frequently Asked Questions
 
