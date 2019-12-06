@@ -59,4 +59,4 @@ With the above syntax, we can now express the following in a **SuttaCentral Refe
 
 ### Frequently Asked Questions
 
-* **Can I search for a SuttaCentral Reference?** In general, yes. Our intent is to support the referencing and retrieval and display of segments and/or documents referenced. In specific contexts, it might not be possible to display some references with current implementations of particular SuttaCentral applications and/or web sites. Over time this will improve.
+* **Can I search for a SuttaCentral Reference?** In general, yes. Our goal is to support the referencing, retrieval and display of segments and/or documents referenced. In specific contexts, it might not be possible to display some references with current implementations of particular SuttaCentral applications and/or web sites. Over time this will improve.
