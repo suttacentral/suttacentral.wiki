@@ -4,6 +4,13 @@ SuttaCentral segmented documents rely on identifiers that uniquely specific atom
 
 Where a *SuttaCentral Identifier* identifies a unique document and/or segment, we also introduce the concept of a *SuttaCentral Reference* that allows us to reference multiple documents and/or segments. For example, <kbd>MN1, MN2</kbd> is a *SuttaCentral Reference* that references two suttas, MN1 and MN2.
 
+### SuttaCentral Identifier
+A *SuttaCentral Identifier* uniquely identifies a segment or a segmented document. For example, `Majjhima Nikaya 1` is identified as **MN1**. 
+
+*SuttaCentral Identifiers* can be qualified with language and author. For example, the English translation of MN1 by Bhante Sujato is identified as **mn1/en/sujato**. Note that identifiers are case independent and internally stored as lowercase.
+
+
+
 ### SuttaCentral Reference
 Informally, a *SuttaCentral Reference* is simply a list of *SuttaCentral Identifiers*. The following are all examples of *SuttaCentral References*:
 
@@ -57,6 +64,7 @@ With the above syntax, we can now express the following in a **SuttaCentral Refe
 * `an1.10-11` the last sutta in AN1.1-10 as well as the first sutta in AN1.11-20
 * `an1.10:1,an1.11:0.1` the last three segments of AN1.1-10 as well as the first segment of AN1.11-20
 * `an1.1:1.1--an1.5:1.3` all segments from AN1.1:1.1 through AN1.5:1.3, inclusive
+* `an1.1:1.1--an1.5:1.3/en/sujato` all segments from AN1.1:1.1 through AN1.5:1.3, inclusive, as translated by Bhante Sujato in English
 
 ### Frequently Asked Questions
 
