@@ -58,6 +58,13 @@ Extended ranges provide a more compact syntax that allows us to rephrase the abo
 
 `an2.1:1.4--2.1`
 
+### Legacy References
+Since SuttaCentral documents may refer to legacy sources, legacy references such as <kbd>pts-vp-pli1.2</kbd> may appear within SuttaCentral documents. The degree of support for legacy references may vary between SuttaCentral applications and the degree of support for legacy references should be individually documented by each SuttaCentral application. Examples of legacy references can be found in [bilara-data/reference](https://github.com/suttacentral/bilara-data/tree/master/reference)
+
+### Use in URLs
+
+TBD
+
 ### Examples
 With the above syntax, we can now express the following in a **SuttaCentral Reference**:
 
