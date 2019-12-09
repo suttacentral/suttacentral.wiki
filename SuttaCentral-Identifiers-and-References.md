@@ -63,7 +63,14 @@ Since SuttaCentral documents may refer to legacy sources, legacy references such
 
 ### Use in URLs
 
-TBD
+The canonical use of SuttaCentral References and Identifiers is to use them directly. For example:
+
+* <kbd>https://suttacentral.net/en/sujato/mn1</kbd>
+* <kbd>https://suttacentral.net/en/sujato/mn1:171.4</kbd>
+
+Given that SuttaCentral documents are themselves sources extensively referenced by other sites, legacy URLs should also be supported. Such support is trivially implemented via redirection in order to educate users.
+
+* <kbd>https://suttacentral.net/mn1/en/sujato</kbd> &rarr; <kbd>https://suttacentral.net/en/sujato/mn1</kbd>
 
 ### Examples
 With the above syntax, we can now express the following in a **SuttaCentral Reference**:
