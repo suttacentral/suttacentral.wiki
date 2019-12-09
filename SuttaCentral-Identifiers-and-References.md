@@ -7,7 +7,7 @@ Where a *SuttaCentral Identifier* identifies a unique document and/or segment, w
 ### SuttaCentral Identifier
 A *SuttaCentral Identifier* uniquely identifies a segment or a segmented document. For example, `Majjhima Nikaya 1` is identified as **MN1**. 
 
-*SuttaCentral Identifiers* can be qualified with language and author. For example, the English translation of MN1 by Bhante Sujato is identified as **mn1/en/sujato**. Note that identifiers are case independent and internally stored as lowercase.
+*SuttaCentral Identifiers* can be qualified with language and author. For example, the English translation of MN1 by Bhante Sujato is identified as **en/sujato/mn1**. Note that identifiers are case independent and internally stored as lowercase.
 
 
 
