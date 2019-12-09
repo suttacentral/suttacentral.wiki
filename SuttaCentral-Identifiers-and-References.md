@@ -63,7 +63,7 @@ Since SuttaCentral documents may refer to legacy sources, legacy references such
 
 ### Use in URLs
 
-The canonical use of SuttaCentral References and Identifiers is to use them directly. For example:
+The canonical use of SuttaCentral References and Identifiers is URLs is to just use them directly. For example:
 
 * <kbd>https://suttacentral.net/en/sujato/mn1</kbd>
 * <kbd>https://suttacentral.net/en/sujato/mn1:171.4</kbd>
