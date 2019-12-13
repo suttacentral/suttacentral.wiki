@@ -63,7 +63,7 @@ Since SuttaCentral documents may refer to legacy sources, legacy references such
 
 ### Use in URLs
 
-The use of SuttaCentral References and Identifiers is URLs is to just use them directly as local HTML links following the `#` symbol. Note that the ID prefix is repeated for historical compatability:
+The use of SuttaCentral References and Identifiers is URLs is to just use them directly as local HTML links following the `#` symbol. Note that the ID prefix is part of the actual file name:
 
 * <kbd>https://suttacentral.net/mn1/en/sujato#mn1:171.4</kbd>
 
