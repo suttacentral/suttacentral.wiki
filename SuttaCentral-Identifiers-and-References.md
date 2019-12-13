@@ -69,7 +69,7 @@ The use of SuttaCentral References and Identifiers is URLs is to just use them d
 
 If no segment is referenced, the above simplifies to:
 
-* <kbd>https://suttacentral.net/en/sujato/mn1</kbd>
+* <kbd>https://suttacentral.net/mn1/en/sujato</kbd>
 
 Web applications will typically not support all possible SuttaCentral References. In particular, ranges comprising multiple suttas may be difficult to represent with web applications designed for singular display of a sutta. Nevertheless, each SuttaCentral application must designate appropriate responses to arbitrary syntactically correct SuttaCentral References and Identifiers in their URLs, even if the appropriate response is simply to say "X is not supported".
 
