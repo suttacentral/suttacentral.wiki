@@ -7,7 +7,7 @@ Where a *SuttaCentral Identifier* identifies a unique document and/or segment, w
 ### SuttaCentral Identifier
 A *SuttaCentral Identifier* uniquely identifies a segment or a segmented document. For example, `Majjhima Nikaya 1` is identified as **MN1**. 
 
-*SuttaCentral Identifiers* can be qualified with language and author. For example, the English translation of MN1 by Bhante Sujato is identified as **en/sujato/mn1**. Note that identifiers are case independent and internally stored as lowercase.
+*SuttaCentral Identifiers* can be qualified with language and author. For example, the English translation of MN1 by Bhante Sujato is identified as **mn1/en/sujato**. Note that identifiers are case independent and internally stored as lowercase.
 
 
 
@@ -63,14 +63,13 @@ Since SuttaCentral documents may refer to legacy sources, legacy references such
 
 ### Use in URLs
 
-The canonical use of SuttaCentral References and Identifiers is URLs is to just use them directly. For example:
+The use of SuttaCentral References and Identifiers is URLs is to just use them directly as local HTML links following the `#` symbol. Note that the ID prefix is repeated for historical compatability:
+
+* <kbd>https://suttacentral.net/mn1/en/sujato#mn1:171.4</kbd>
+
+If no segment is referenced, the above simplifies to:
 
 * <kbd>https://suttacentral.net/en/sujato/mn1</kbd>
-* <kbd>https://suttacentral.net/en/sujato/mn1:171.4</kbd>
-
-Given that SuttaCentral documents are themselves sources extensively referenced by other sites, legacy URLs should also be supported. Such support is trivially implemented via redirection in order to educate users.
-
-* <kbd>https://suttacentral.net/mn1/en/sujato</kbd> &rarr; <kbd>https://suttacentral.net/en/sujato/mn1</kbd>
 
 Web applications will typically not support all possible SuttaCentral References. In particular, ranges comprising multiple suttas may be difficult to represent with web applications designed for singular display of a sutta. Nevertheless, each SuttaCentral application must designate appropriate responses to arbitrary syntactically correct SuttaCentral References and Identifiers in their URLs, even if the appropriate response is simply to say "X is not supported".
 
