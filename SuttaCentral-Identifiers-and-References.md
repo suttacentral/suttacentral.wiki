@@ -98,6 +98,13 @@ mn1:1.1: Beginning of text.
 
 When a heading appears in the middle of a text, a caret is added. This is because in some cases you have numbering like, say, 3.1 for the beginning of the text, for which the heading would be 3.1.0, but that would typically sort afterwards. So we use 3.1.^0.
 
+```
+   Bhante, please explain? It seems we could just have:
+  
+   3.0 Heading  (i.e., why 3.1.^0 Heading?)
+   3.1 Text
+```
+
 ### Added segments use alphabetic notation
 
 Sometimes a translation or edition adds segments that do not exist in the root text. This may be because of handling abbreviations differently, or adding headings for clarity. In such cases a segment uses alphabetic notation to make it unambiguous.
