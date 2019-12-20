@@ -28,7 +28,9 @@ Here is a range of segments:
 
 `MN1:171.4-5`
 
-Ranges allow us to express a list of *SuttaCentral Identifiers* concisely and precisely. The dash in "4-5" literally stands for "4 and all the numbers up to and including 5"
+Ranges allow us to express a list of *SuttaCentral Identifiers* concisely and precisely. The dash in "4-5" literally stands for "4 and all the numbers up to and including 5". Since ranges are historical, they can also be used in *SuttaCentral Identifiers* for documents that aggregate content:
+
+`AN1.1-10`
 
 Ranges work quite well on their own to shorten lists. And we can even use them in lists. In the following we reference a range of segments (i.e., `MN1:171.4-5`) as well as an entire sutta (i.e., `MN2`):
 
