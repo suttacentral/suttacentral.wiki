@@ -29,13 +29,13 @@ Note that SC uses single quotes (`'`) for attributes across all its HTML.
   <article id='an4.4' lang='en'>
     <header>
       <nav>
-				<ul>
-					<li class='nikaya'>Numbered Discourses</li>
-					<li class='nipata'>The Book of the Fours</li>
-					<li class='pannasaka'>The First Fifty</li>
-					<li class='vagga'>At Bhaṇḍagāma</li>
-				</ul>
-			</nav>
+	<ul>
+          <li class='nikaya'>Numbered Discourses</li>
+          <li class='nipata'>The Book of the Fours</li>
+          <li class='pannasaka'>The First Fifty</li>
+          <li class='vagga'>At Bhaṇḍagāma</li>
+	</ul>
+      </nav>
       <h1 class='sutta'>4.4. Maimed (2)</h1>
     </header>
     <p> … </p>
@@ -61,11 +61,11 @@ Note that SC uses single quotes (`'`) for attributes across all its HTML.
   <section id='an1.21-30' lang='en'>
     <header>
       <nav>
-				<ul>
-					<li class='nikaya'>Numbered Discourses</li>
-					<li class='nipata'>The Book of the Ones</li>
-				</ul>
-			</nav>
+	<ul>
+          <li class='nikaya'>Numbered Discourses</li>
+          <li class='nipata'>The Book of the Ones</li>
+	</ul>
+      </nav>
       <h1 class='vagga'>1.21–30. Useless</h1>
     </header>
     <article id='an1.21'>
