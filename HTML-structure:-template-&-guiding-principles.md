@@ -1,14 +1,15 @@
-- [Templates](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#templates)
-  - [Single sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#for-a-single-sutta)
-  - [Vagga-sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#for-a-vagga-sutta)
-- [Guiding principles](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#guiding-principles)
-  - [Structure our HTML such that it assumes remixing is likely](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#structure-our-html-such-that-it-assumes-remixing-is-likely)
-  - [In text pages, every `<article>` is a sutta, and no `<section>` is a sutta](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#in-text-pages-every-article-is-a-sutta-and-no-section-is-a-sutta)
-  - [Every `<section>` represents some level in the Tipitaka hierarchy.](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#every-section-represents-some-level-in-the-tipitaka-hierarchy)
-  - [Every `<section>` corresponds exactly with an item in the sidebar](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#every-section-corresponds-exactly-with-an-item-in-the-sidebar)
-  - [`<hX>` elements represent the local hierarchy of the page](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#hx-elements-represent-the-local-hierarchy-of-the-page)
-  - [Use `class` (not `id`), with values in Pali, for all supertitle structural info](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#use-class-not-id-with-values-in-pali-for-all-supertitle-structural-info)
-  - [All `id` attributes are UIDs](https://github.com/suttacentral/suttacentral/wiki/legacy-texts-html-structure:-template-&-guiding-principles#all-id-attributes-are-uids)
+- [Templates](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#templates)
+  - [Single sutta](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#for-a-single-sutta)
+  - [Vagga-sutta](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#for-a-vagga-sutta)
+- [Guiding principles](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#guiding-principles)
+  - [Structure our HTML such that it assumes remixing is likely](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#structure-our-html-such-that-it-assumes-remixing-is-likely)
+  - [In text pages, every `<article>` is a sutta, and no `<section>` is a sutta](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#in-text-pages-every-article-is-a-sutta-and-no-section-is-a-sutta)
+  - [Every `<section>` represents some level in the Tipitaka hierarchy.](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#every-section-represents-some-level-in-the-tipitaka-hierarchy)
+  - [Every `<section>` corresponds exactly with an item in the sidebar](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#every-section-corresponds-exactly-with-an-item-in-the-sidebar)
+  - [`<hX>` elements represent the local hierarchy of the page](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#hx-elements-represent-the-local-hierarchy-of-the-page)
+  - [Use `class` (not `id`), with values in Pali, for all supertitle structural info](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#use-class-not-id-with-values-in-pali-for-all-supertitle-structural-info)
+  - [All `id` attributes are UIDs](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#all-id-attributes-are-uids)
+- [Addendum](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles#addendum)
 
 ## Templates
 
@@ -27,10 +28,14 @@ Note that SC uses single quotes (`'`) for attributes across all its HTML.
 <body>
   <article id='an4.4' lang='en'>
     <header>
-      <p class='nikaya'>Numbered Discourses</p>
-      <p class='nipata'>The Book of the Fours</p>
-      <p class='pannasaka'>The First Fifty</p>
-      <p class='vagga'>At Bhaṇḍagāma</p>
+      <nav>
+				<ul>
+					<li class='nikaya'>Numbered Discourses</li>
+					<li class='nipata'>The Book of the Fours</li>
+					<li class='pannasaka'>The First Fifty</li>
+					<li class='vagga'>At Bhaṇḍagāma</li>
+				</ul>
+			</nav>
       <h1 class='sutta'>4.4. Maimed (2)</h1>
     </header>
     <p> … </p>
@@ -55,8 +60,12 @@ Note that SC uses single quotes (`'`) for attributes across all its HTML.
 <body>
   <section id='an1.21-30' lang='en'>
     <header>
-      <p class='nikaya'>Numbered Discourses</p>
-      <p class='nipata'>The Book of the Ones</p>
+      <nav>
+				<ul>
+					<li class='nikaya'>Numbered Discourses</li>
+					<li class='nipata'>The Book of the Ones</li>
+				</ul>
+			</nav>
       <h1 class='vagga'>1.21–30. Useless</h1>
     </header>
     <article id='an1.21'>
