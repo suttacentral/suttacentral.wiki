@@ -13,7 +13,9 @@
 
 ## Templates
 
-Note that SC uses single quotes (`'`) for attributes across all its HTML.
+**Note:** 
+- SC uses single quotes (`'`) for attributes across all its HTML.
+- the `nav` element should be omitted in legacy format texts.
 
 ### For a single sutta:
 
@@ -151,6 +153,8 @@ This gets complicated when considering non-Pali texts, although these typically 
 Since the nature of the hierarchies is complex, we cannot always relate things just by their kind. For example, sections of the Samyutta are called "samyutta" and sections of the Anguttara are called "nipata". Yet in terms of the hierarchy they play a similar role, and it is tempting to assign a more generic term such as "sub-division" to both. However, since such relations cannot always be anticipated in detail, we should *not* attempt to encode them in the HTML. Rather, such relations should be specified independently in JSON.
 
 Since these are "kinds" of things, we should use a class rather than an ID for "vagga" etc. Further, all structural classes in supertitles should be in Pali.
+
+Supertiles should be coded as lists as the examples given for sub/super-titles in [the spec]( https://www.w3.org/TR/html52/common-idioms-without-dedicated-elements.html#common-idioms-without-dedicated-elements) are more appropriately titles _for that thing_. However, supertitles are not really titles _for that thing_ (in most cases) but rather are hierarchical categories above the sutta. As such they are much more like a breadcrumb navigation.
 
 [_Note that these terms are typically the last part of the sidebar/suttaplex URL, eg. /an3-dutiyapannasaka would be class='pannasaka'. It would probably be better to make these more clearly separate in the URL, i.e. an3-dutiya-pannasaka. We could then make the rule: every `<section>` has a class name that is identical with what follows the final hyphen in the URL. This may not be practical this would be, it's worth investigating anyway._
 
