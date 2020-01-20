@@ -1,8 +1,8 @@
 
-- [Basic structure templates](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-working-draft#basic-structure-templates)
-- [Body elements and classes](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-working-draft#body-elements-and-classes)
-- [Attribute order](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-working-draft#attribute-order)
-- [Punctuation](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-working-draft#typography)
+- Basic structure templates
+- Main body elements and classes
+- Attribute order
+- Punctuation
 
 
 ## Basic structure templates
@@ -295,7 +295,6 @@ For descriptions of SuttaCentral's different classes see [this test page](https:
 
 With the aim of maintaining markup that's easy to read and batch manipulate [Code Guide's recommended attribute order](https://codeguide.co/#html-attribute-order) has been adopted:
 
->
 - class
 - id, name
 - data-*
