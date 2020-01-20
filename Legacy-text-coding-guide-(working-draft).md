@@ -1,6 +1,6 @@
 
 - Basic structure templates
-- Main body elements and classes
+- Body elements and classes
 - Attribute order
 - Punctuation
 
