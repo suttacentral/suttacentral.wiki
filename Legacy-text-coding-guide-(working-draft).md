@@ -311,6 +311,6 @@ The grammatical conventions of the relevant languages will have to be checked an
 
 Some common things to watch for:
 
-- **Ellipses** - The ellipse character (`…`) ought to be used rather than three dots (`...`).
+- **Ellipses (`…`)** - The ellipse character ought to be used rather than three dots (`...`).
 - **Apostrophes and quote marks** - Straight single (`'`) and double (`"`) quote marks should be replaced with curved or angular quote marks appropriate for the language.
-- **Hyphens, en & em dashed** - again this will be language sepecific.
+- **Hyphens (`-`), en (`–`) & em dashes (`—`)** - again this will be language specific.
