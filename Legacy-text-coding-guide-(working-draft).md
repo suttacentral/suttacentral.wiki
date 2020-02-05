@@ -1,8 +1,9 @@
 
-- Basic structure templates
-- Body elements and classes
-- Attribute order
-- Punctuation
+- [Basic structure templates](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#basic-structure-templates)
+- [Sutta IDs](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#sutta-ids)
+- [Body elements and classes](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#body-elements-and-classes)
+- [Attribute order](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#attribute-order)
+- [Punctuation](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#punctuation)
 
 
 ## Basic structure templates
@@ -84,7 +85,143 @@
 
 </details>
 
-For more information about the underlying principles of these templates see [HTML structure: template & guiding principles](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles).
+[More on SC's HTML guiding principles](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles).
+
+As a rough explanation of when to use which template, there are three kinds of file name / id you'll encounter:
+
+* a straightforward single sutta, eg. an10.219;
+* a vagga-sutta (or "range sutta") in which several suttas have been grouped together in one text, but the individual suttas can stand independently and are marked up individually, being wrapped in `<article>` and given a `.sutta` in their heading tags, eg. an1.21-30 — within SuttaCentral these are known as "debaked" suttas; 
+* a vagga-sutta that contains several suttas (often highly abbreviated), but is taken as one whole sutta. eg. sn12.72-81
+
+Vagga-suttas (suttas) are not they same thing as vaggas (a structural division in the canon roughly equivalent to a chapter or section) and do not necessarily map perfectly onto vaggas (although in many cases do); eg. an5.257-263 is within the "Upasampadā Vagga" but is not the vagga itself.
+
+Below are full lists of debaked and baked vagga-suttas:
+
+<details>
+<summary><b>Debaked vagga-sutta list</b></summary>
+an1.1-10
+an1.11-20
+an1.21-30
+an1.31-40
+an1.41-50
+an1.51-60
+an1.61-70
+an1.71-81
+an1.82-97
+an1.98-139
+an1.140-149
+an1.150-169
+an1.170-187
+an1.188-197
+an1.198-208
+an1.209-218
+an1.219-234
+an1.235-247
+an1.248-257
+an1.258-267
+an1.268-277
+an1.278-286
+an1.287-295
+an1.296-305
+an1.306-315
+an1.316-332
+an1.333-377
+an1.394-574
+an1.575-615
+an1.616-627
+an2.1-10
+an2.11-20
+an2.21-31
+an2.32-41
+an2.42-51
+an2.52-63
+an2.64-76
+an2.77-86
+an2.87-97
+an2.98-117
+an2.118-129
+an2.130-140
+an2.141-150
+an2.151-162
+an2.163-179
+an2.180-229
+an2.280-309
+an2.310-479
+an3.156-162
+an3.163-182
+an11.22-29
+sn12.83-92
+sn12.93-213
+sn23.23-33
+sn23.35-45
+sn33.11-15
+sn33.16-20
+sn33.51-54
+sn35.33-42
+sn35.43-51
+sn43.14-43
+sn45.104-108
+sn45.110-114
+sn45.116-120
+
+(Note: for the Anguttara ones and twos the above covers the whole nipata except an1.378-393 and an2.230-279)
+
+</details>
+
+For these suttas we use the vagga-sutta html template:
+
+<details>
+ <summary><b>Debaked sutta template</b></summary>
+
+
+```html
+<section id='an1.21-30' lang='en'>
+<header>
+<nav>
+…
+</nav>
+<h1 class='vagga'>1.21–30. Useless</h1>
+</header>
+<article id='an1.21'>
+<h2 class='sutta'>1.21</h2>
+<p>…</p>
+</article>
+<article id='an1.22'>
+<h2 class='sutta'>1.22</h2>
+<p>…</p>
+</article>
+```
+
+</details>
+
+
+For any other vagga-/range-suttas we use the single sutta template:
+
+<details>
+ <summary><b>Single sutta template</b></summary>
+
+
+```html
+<article id='sn12.72-81' lang='en'>
+<header>
+<nav>
+…
+</nav>
+<h1 class='sutta'>12.72–81. Birth, Etc.</h1>
+</header>
+<p> … </p>
+<footer>
+```
+
+</details>
+
+
+
+## Sutta IDs
+
+It is essential that sutta IDs and file names correspond to [SuttaCentral's numbering system](https://suttacentral.net/numbering). Some translations may have been translated from sources that have some variations in numbering, so where necessary it is important to align them with SuttaCentral in order for the texts to match correctly.
+
+For example on the Access to Insight website Thanissaro Bhikkhu's translation of the _Kodhana Sutta_ is listed as AN 7.60, however, on SuttaCentral it is listed as AN 7.64.
 
 
 ## Body elements and classes
