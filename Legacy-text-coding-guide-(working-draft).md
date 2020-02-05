@@ -91,11 +91,11 @@ As a rough explanation of when to use which template, there are three kinds text
 
 * a straightforward single sutta, eg. an10.219;
 * a vagga-sutta (or "range sutta") in which several suttas have been grouped together in one text, but the individual suttas can stand independently and are marked up individually, being wrapped in `<article>` and given a `.sutta` in their heading tags, eg. an1.21-30 — within SuttaCentral these are known as "debaked" suttas; 
-* a vagga-sutta that contains several suttas (often highly abbreviated), but is taken as one whole sutta. eg. sn12.72-81
+* a vagga-sutta that contains several suttas (often highly abbreviated), but is taken as one whole sutta. eg. sn12.72-81.
 
 Vagga-suttas (suttas) are not they same thing as vaggas (a structural division in the canon roughly equivalent to a chapter or section) and do not necessarily map perfectly onto vaggas (although in many cases do); eg. an5.257-263 is within the "Upasampadā Vagga" but is not the vagga itself.
 
-Below are full lists of debaked and baked vagga-suttas:
+The following is a full list of debaked vagga-suttas:
 
 <details>
 <summary><b>Debaked vagga-sutta list</b></summary>
