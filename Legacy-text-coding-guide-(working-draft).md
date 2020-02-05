@@ -87,7 +87,7 @@
 
 [More on SC's HTML guiding principles](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles).
 
-As a rough explanation of when to use which template, there are three kinds of file name / id you'll encounter:
+As a rough explanation of when to use which template, there are three kinds text you'll encounter (identifiable by file name / id):
 
 * a straightforward single sutta, eg. an10.219;
 * a vagga-sutta (or "range sutta") in which several suttas have been grouped together in one text, but the individual suttas can stand independently and are marked up individually, being wrapped in `<article>` and given a `.sutta` in their heading tags, eg. an1.21-30 — within SuttaCentral these are known as "debaked" suttas; 
