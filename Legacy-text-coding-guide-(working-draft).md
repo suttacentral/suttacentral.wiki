@@ -87,6 +87,8 @@
 
 [More on SC's HTML guiding principles](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles).
 
+-----
+
 As a rough explanation of when to use which template, there are three kinds text you'll encounter (identifiable by file name / id):
 
 * a straightforward single sutta, eg. an10.219;
@@ -99,70 +101,71 @@ The following is a full list of debaked vagga-suttas:
 
 <details>
 <summary><b>Debaked vagga-sutta list</b></summary>
-an1.1-10
-an1.11-20
-an1.21-30
-an1.31-40
-an1.41-50
-an1.51-60
-an1.61-70
-an1.71-81
-an1.82-97
-an1.98-139
-an1.140-149
-an1.150-169
-an1.170-187
-an1.188-197
-an1.198-208
-an1.209-218
-an1.219-234
-an1.235-247
-an1.248-257
-an1.258-267
-an1.268-277
-an1.278-286
-an1.287-295
-an1.296-305
-an1.306-315
-an1.316-332
-an1.333-377
-an1.394-574
-an1.575-615
-an1.616-627
-an2.1-10
-an2.11-20
-an2.21-31
-an2.32-41
-an2.42-51
-an2.52-63
-an2.64-76
-an2.77-86
-an2.87-97
-an2.98-117
-an2.118-129
-an2.130-140
-an2.141-150
-an2.151-162
-an2.163-179
-an2.180-229
-an2.280-309
-an2.310-479
-an3.156-162
-an3.163-182
-an11.22-29
-sn12.83-92
-sn12.93-213
-sn23.23-33
-sn23.35-45
-sn33.11-15
-sn33.16-20
-sn33.51-54
-sn35.33-42
-sn35.43-51
-sn43.14-43
-sn45.104-108
-sn45.110-114
-sn45.116-120
+an1.1-10<br>
+an1.11-20<br>
+an1.21-30<br>
+an1.31-40<br>
+an1.41-50<br>
+an1.51-60<br>
+an1.61-70<br>
+an1.71-81<br>
+an1.82-97<br>
+an1.98-139<br>
+an1.140-149<br>
+an1.150-169<br>
+an1.170-187<br>
+an1.188-197<br>
+an1.198-208<br>
+an1.209-218<br>
+an1.219-234<br>
+an1.235-247<br>
+an1.248-257<br>
+an1.258-267<br>
+an1.268-277<br>
+an1.278-286<br>
+an1.287-295<br>
+an1.296-305<br>
+an1.306-315<br>
+an1.316-332<br>
+an1.333-377<br>
+an1.394-574<br>
+an1.575-615<br>
+an1.616-627<br>
+an2.1-10<br>
+an2.11-20<br>
+an2.21-31<br>
+an2.32-41<br>
+an2.42-51<br>
+an2.52-63<br>
+an2.64-76<br>
+an2.77-86<br>
+an2.87-97<br>
+an2.98-117<br>
+an2.118-129<br>
+an2.130-140<br>
+an2.141-150<br>
+an2.151-162<br>
+an2.163-179<br>
+an2.180-229<br>
+an2.280-309<br>
+an2.310-479<br>
+an3.156-162<br>
+an3.163-182<br>
+an11.22-29<br>
+sn12.83-92<br>
+sn12.93-213<br>
+sn23.23-33<br>
+sn23.35-45<br>
+sn33.11-15<br>
+sn33.16-20<br>
+sn33.51-54<br>
+sn35.33-42<br>
+sn35.43-51<br>
+sn43.14-43<br>
+sn45.104-108<br>
+sn45.110-114<br>
+sn45.116-120<br>
+<br>
 
 (Note: for the Anguttara ones and twos the above covers the whole nipata except an1.378-393 and an2.230-279)
 
@@ -221,7 +224,7 @@ For any other vagga-/range-suttas we use the single sutta template:
 
 It is essential that sutta IDs and file names correspond to [SuttaCentral's numbering system](https://suttacentral.net/numbering). Some translations may have been translated from sources that have some variations in numbering, so where necessary it is important to align them with SuttaCentral in order for the texts to match correctly.
 
-For example on the Access to Insight website Thanissaro Bhikkhu's translation of the _Kodhana Sutta_ is listed as AN 7.60, however, on SuttaCentral it is listed as AN 7.64.
+For example, on the Access to Insight website Thanissaro Bhikkhu's translation of the _Kodhana Sutta_ is listed as AN 7.60, however, on SuttaCentral it is listed as AN 7.64.
 
 
 ## Body elements and classes
