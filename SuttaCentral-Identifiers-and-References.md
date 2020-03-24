@@ -116,7 +116,7 @@ Here is a typical example from the Vinaya:
   "pli-tv-bu-vb-ss5:4.6.1^a": "Mediating between a man and one protected by her mother: a single motive ",
   "pli-tv-bu-vb-ss5:4.6.1": "A man sends a monk, saying, ",
 ```
-If there are more than 26 added segments, use `aa`, `bb` etc.
+If there are more than 26 added segments, use `aa`, `ab`, `ac`,...,`ba`,`bb` etc.
 
 
 ## Frequently Asked Questions
