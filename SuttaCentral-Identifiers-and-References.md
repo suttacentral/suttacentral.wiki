@@ -109,15 +109,22 @@ When a heading appears in the middle of a text, a caret is added. This is becaus
 
 Sometimes a translation or edition adds segments that do not exist in the root text. This may be because of handling abbreviations differently, or adding headings for clarity. In such cases a segment uses alphabetic notation to make it unambiguous.
 
-Here is a typical example from the Vinaya:
+Here is an example from the Vinaya, where a caret *precedes* the non-caret version and indicates an annotational inserted segment not in the root text:
 
 ```
   "pli-tv-bu-vb-ss5:4.5.66": "The permutation series on momentary wives is finished. ",
   "pli-tv-bu-vb-ss5:4.6.1^a": "Mediating between a man and one protected by her mother: a single motive ",
   "pli-tv-bu-vb-ss5:4.6.1": "A man sends a monk, saying, ",
 ```
-If there are more than 26 added segments, use `aa`, `ab`, `ac`,...,`ba`,`bb` etc.
 
+Another example from the Vinaya omits the caret but uses an alphabetic identifier to indicate an appended segment that implicitly exists in the root text.
+
+```
+  "pli-tv-bi-vb-np6:2.3.4": "if there are dangers; ",
+  "pli-tv-bi-vb-np6:2.3.4a": "if she is insane; ", 
+```
+
+If there are more than 26 added segments, use `aa`, `ab`, `ac`,...,`ba`,`bb` etc.
 
 ## Frequently Asked Questions
 
