@@ -97,8 +97,6 @@ mn1:1.1: Beginning of text.
 ```
 ### Subheadings use zeroth level or, when necessary, caret
 
-# Revision of this spec!
-
 By subheading we mean any heading of `<h2>`–`<h6>` that appears inside a text. 
 
 Normally a subheading takes a zeroth level.
