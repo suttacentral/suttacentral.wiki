@@ -83,7 +83,7 @@ With the above syntax, we can now express the following in a **SuttaCentral Refe
 * `an1.1:1.1--an1.5:1.3` all segments from AN1.1:1.1 through AN1.5:1.3, inclusive
 * `an1.1:1.1--an1.5:1.3/en/sujato` all segments from AN1.1:1.1 through AN1.5:1.3, inclusive, as translated by Bhante Sujato in English
 
-## Tricky cases
+## Tricky cases: zeros, carets, and alphabetics
 
 ### Headings in root text use zeroth level
 
@@ -119,7 +119,14 @@ mn1:4.8: Unbeknownst to little Red Riding Hood,
 
 Sometimes a translation or edition adds segments that do not exist in the root text. This may be because of handling abbreviations differently, or adding headings for clarity. In such cases a segment uses alphabetic notation to make it unambiguous.
 
-Here is an example from the Vinaya, where a caret *precedes* the non-caret version and indicates an annotational inserted segment not in the root text:
+An example from the Vinaya uses an alphabetic identifier to indicate an appended segment that implicitly exists in the root text.
+
+```
+  "pli-tv-bi-vb-np6:2.3.4": "if there are dangers; ",
+  "pli-tv-bi-vb-np6:2.3.4a": "if she is insane; ", 
+```
+
+Sometimes alphabetic notation is combined with caret to indicate "added preceding segment". Here is an example from the Vinaya, where a caret *precedes* the non-caret version and indicates an annotational inserted segment not in the root text:
 
 ```
   "pli-tv-bu-vb-ss5:4.5.66": "The permutation series on momentary wives is finished. ",
@@ -127,11 +134,12 @@ Here is an example from the Vinaya, where a caret *precedes* the non-caret versi
   "pli-tv-bu-vb-ss5:4.6.1": "A man sends a monk, saying, ",
 ```
 
-Another example from the Vinaya omits the caret but uses an alphabetic identifier to indicate an appended segment that implicitly exists in the root text.
+Such careted segments may indicate a section heading that is not found in the original. Note that such usage is characteristic of the Vinaya, which is a highly structured text. Here is an example of what such markup looks like.
 
 ```
-  "pli-tv-bi-vb-np6:2.3.4": "if there are dangers; ",
-  "pli-tv-bi-vb-np6:2.3.4a": "if she is insane; ", 
+"pli-tv-bi-vb-np12:2.1.16": "{}</p></article></section>",
+"pli-tv-bi-vb-np12:2.1.17^a": "<section class='vinaya-cakka'><h2>{}</h2>",
+"pli-tv-bi-vb-np12:2.1.17": "<p>{}",
 ```
 
 If there are more than 26 added segments, use `aa`, `ab`, `ac`,...,`ba`,`bb` etc.
