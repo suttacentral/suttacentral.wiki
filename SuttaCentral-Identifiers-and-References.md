@@ -95,14 +95,26 @@ mn1:0.2: second line of supertitle
 mn1:0.3: Main Heading
 mn1:1.1: Beginning of text.
 ```
+### Subheadings use zeroth level or, when necessary, caret
 
-When a heading appears in the middle of a text, a caret is added. This is because in some cases you have numbering like, say, 3.1 for the beginning of the text, for which the heading would be 3.1.0, but that would typically sort afterwards. So we use 3.1.^0.
+# Revision of this spec!
+
+By subheading we mean any heading of `<h2>`–`<h6>` that appears inside a text. 
+
+Normally a subheading takes a zeroth level.
 
 ```
-   Bhante, please explain? It seems we could just have:
-  
-   3.0 Heading  (i.e., why 3.1.^0 Heading?)
-   3.1 Text
+mn1:4.7: and they all lived happily ever after.
+mn1:5.0: A New Beginning
+mn1:5.1: Once upon a time,
+```
+
+However, in certain (hopefully rare) cases, a subheading may appear in the middle of a section. This happens when a pre-existing set of sections is used, and the Mahasangiti text inserts a heading in the middle. 
+
+```
+mn1:4.7: and the wolf licked its lips.
+mn1:4.8^0: A Perilous Sleep
+mn1:4.8: Unbeknownst to little Red Riding Hood,
 ```
 
 ### Added segments use alphabetic notation
