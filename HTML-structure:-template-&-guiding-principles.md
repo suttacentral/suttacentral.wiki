@@ -15,11 +15,11 @@
 
 **Note:** 
 - SC uses single quotes (`'`) for attributes across all its HTML.
-- the `nav` element should be omitted in legacy format texts.
+- "Baked" range-suttas are suttas that contain several suttas consolidated into an indivisible, single sutta, while "debaked" range-suttas contain suttas that can be meaningfully split into individual suttas. See the addendum for a list of debaked suttas.
 
 ### For a single sutta:
 
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -30,15 +30,13 @@
 <body>
   <article id='an4.4' lang='en'>
     <header>
-      <nav>
 	<ul>
           <li class='nikaya'>Numbered Discourses</li>
           <li class='nipata'>The Book of the Fours</li>
           <li class='pannasaka'>The First Fifty</li>
           <li class='vagga'>At Bhaṇḍagāma</li>
 	</ul>
-      </nav>
-      <h1 class='sutta'>4.4. Maimed (2)</h1>
+      <h1 class='sutta-title'>4.4. Maimed (2)</h1>
     </header>
     <p> … </p>
     <footer>
@@ -49,9 +47,9 @@
 </html>
 ```
 
-### For a vagga-sutta:
+### For a baked range-sutta:
 
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -60,22 +58,50 @@
   <title></title>
 </head>
 <body>
-  <section id='an1.21-30' lang='en'>
+  <article class='range' id='an2.230-279' lang='en'>
     <header>
-      <nav>
+	<ul>
+          <li class='nikaya'>Numbered Discourses</li>
+          <li class='nipata'>The Book of the Twos</li>
+	  <li class='vagga'>Abbreviated Texts Beginning with the Unskillful</li>
+	</ul>
+      <h1 class='range-title'>2.230-279</h1>
+    </header>
+    <p> … </p>
+    <footer>
+      <p>…</p>
+    </footer>
+  </article>
+</body>
+</html>
+```
+
+### For a debaked range-sutta:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='author' content='Bhikkhu Sujato'>
+  <title></title>
+</head>
+<body>
+  <section class='range' id='an1.21-30' lang='en'>
+    <header>
 	<ul>
           <li class='nikaya'>Numbered Discourses</li>
           <li class='nipata'>The Book of the Ones</li>
+	  <li class='vagga'>Useless</li>
 	</ul>
-      </nav>
-      <h1 class='vagga'>1.21–30. Useless</h1>
+      <h1 class='range-title'>1.21–30. Useless</h1>
     </header>
     <article id='an1.21'>
-      <h2 class='sutta'>1.21</h2>
+      <h2 class='sutta-title'>1.21</h2>
       <p>…</p>
     </article>
     <article id='an1.22'>
-      <h2 class='sutta'>1.22</h2>
+      <h2 class='sutta-title'>1.22</h2>
       <p>…</p>
     </article>
     <footer>
@@ -169,7 +195,7 @@ A naturally occurring result of the above structure is that it makes the use of 
 
 ### Addendum
 
-The following is a complete list of SC's "debaked" vaggasutta suttas (ie. meaningfully split into individual suttas using `<article id='X'>` as given in this template):
+The following is a complete list of SC's "debaked" range-suttas (ie. meaningfully split into individual suttas using `<article id='X'>` as given in this template):
 
 Anguttara ones and twos (except an1.378-393 and an2.230-279)<br>
 an3.156-162<br>
