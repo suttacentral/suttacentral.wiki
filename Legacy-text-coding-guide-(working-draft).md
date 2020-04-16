@@ -8,7 +8,9 @@
 
 ## Basic structure templates
 
-**Note:** SC uses single quotes (`'`) for attributes across all its HTML.
+**Note:**
+- SC uses single quotes (`'`) for attributes across all its HTML.
+- "Baked" range-suttas are suttas that contain several suttas consolidated into an indivisible, single sutta, while "debaked" range-suttas contain suttas that can be meaningfully split into individual suttas. See the addendum for a list of debaked suttas.
 
 
 <details>
@@ -32,7 +34,7 @@
           <li class='pannasaka'>The First Fifty</li>
           <li class='vagga'>At Bhaṇḍagāma</li>
 	</ul>
-      <h1 class='sutta'>4.4. Maimed (2)</h1>
+      <h1 class='sutta-title'>4.4. Maimed (2)</h1>
     </header>
     <p> … </p>
     <footer>
@@ -47,7 +49,7 @@
 
 
 <details>
- <summary><b>Vagga-sutta template</b></summary>
+ <summary><b>Baked range-sutta template</b></summary>
 
 
 ```html
@@ -59,20 +61,55 @@
   <title></title>
 </head>
 <body>
-  <section id='an1.21-30' lang='en'>
+  <article class='range' id='an2.230-279' lang='en'>
+    <header>
+	<ul>
+          <li class='nikaya'>Numbered Discourses</li>
+          <li class='nipata'>The Book of the Twos</li>
+	  <li class='vagga'>Abbreviated Texts Beginning with the Unskillful</li>
+	</ul>
+      <h1 class='range-title'>2.230-279</h1>
+    </header>
+    <p> … </p>
+    <footer>
+      <p>…</p>
+    </footer>
+  </article>
+</body>
+</html>
+```
+
+</details>
+
+
+<details>
+ <summary><b>Debaked range-sutta template</b></summary>
+
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='author' content='Bhikkhu Sujato'>
+  <title></title>
+</head>
+<body>
+  <section class='range' id='an1.21-30' lang='en'>
     <header>
 	<ul>
           <li class='nikaya'>Numbered Discourses</li>
           <li class='nipata'>The Book of the Ones</li>
+	  <li class='vagga'>Useless</li>
 	</ul>
-      <h1 class='vagga'>1.21–30. Useless</h1>
+      <h1 class='range-title'>1.21–30. Useless</h1>
     </header>
     <article id='an1.21'>
-      <h2 class='sutta'>1.21</h2>
+      <h2 class='sutta-title'>1.21</h2>
       <p>…</p>
     </article>
     <article id='an1.22'>
-      <h2 class='sutta'>1.22</h2>
+      <h2 class='sutta-title'>1.22</h2>
       <p>…</p>
     </article>
     <footer>
@@ -92,15 +129,15 @@
 As a rough explanation of when to use which template, there are three kinds text you'll encounter (identifiable by file name / id):
 
 * a straightforward single sutta, eg. an10.219;
-* a vagga-sutta (or "range sutta") in which several suttas have been grouped together in one text, but the individual suttas can stand independently and are marked up individually, being wrapped in `<article>` and given a `.sutta` in their heading tags, eg. an1.21-30 — within SuttaCentral these are known as "debaked" suttas; 
-* a vagga-sutta that contains several suttas (often highly abbreviated), but is taken as one whole sutta. eg. sn12.72-81.
+* a range-sutta (or "range sutta") in which several suttas have been grouped together in one text, but the individual suttas can stand independently and are marked up individually, being wrapped in `<article>` and given a `.sutta` in their heading tags, eg. an1.21-30 — within SuttaCentral these are known as "debaked" suttas; 
+* a range-sutta that contains several suttas (often highly abbreviated), but is taken as one whole sutta. eg. sn12.72-81.
 
-Vagga-suttas (suttas) are not they same thing as vaggas (a structural division in the canon roughly equivalent to a chapter or section) and do not necessarily map perfectly onto vaggas (although in many cases do); eg. an5.257-263 is within the "Upasampadā Vagga" but is not the vagga itself.
+range-suttas (suttas) are not they same thing as vaggas (a structural division in the canon roughly equivalent to a chapter or section) and do not necessarily map perfectly onto vaggas (although in many cases do); eg. an5.257-263 is within the "Upasampadā Vagga" but is not the vagga itself.
 
-The following is a full list of debaked vagga-suttas:
+The following is a full list of debaked range-suttas:
 
 <details>
-<summary><b>Debaked vagga-sutta list</b></summary>
+<summary><b>Debaked range-sutta list</b></summary>
 an1.1-10<br>
 an1.11-20<br>
 an1.21-30<br>
@@ -171,7 +208,7 @@ sn45.116-120<br>
 
 </details>
 
-For these suttas we use the vagga-sutta html template:
+For these suttas we use the range-sutta html template:
 
 <details>
  <summary><b>Debaked sutta template</b></summary>
