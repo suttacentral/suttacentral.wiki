@@ -283,7 +283,7 @@ as nonself … <span class='add'>all as above</span> … When one knows and
 sees thus, bhikkhu, the underlying tendencies are uprooted.”</p>
 ```
 
-In the following example the `add` class has been used to replace square brackets the translator has used to mark an addition they've made.
+In the following example the `add` class has been used to replace square brackets the translator has used to mark a clarifying addition they've made.
 
 ```html
 <p><a class='sc' id='sc54'></a>“But what, Master Gotama, is most helpful for 
