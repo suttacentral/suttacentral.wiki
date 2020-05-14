@@ -173,8 +173,6 @@ It is essential that sutta IDs and file names correspond to [SuttaCentral's numb
 
 For example, on the Access to Insight website Thanissaro Bhikkhu's translation of the _Kodhana Sutta_ is listed as AN 7.60, however, on SuttaCentral it is listed as AN 7.64.
 
-
-<br><br>
 ## Body elements and classes
 
 ### Examples
@@ -196,7 +194,7 @@ class='publication-date'>`.
 If the original text contains paragraph references, keep them. Such references must take the form:
 
 ```
-<a class='ref foo' id='foo123'>Foo 123</a>
+<a class='ref foo' id='foo123' href='#foo123'>Foo 123</a>
 ```
 
 Where:
@@ -205,6 +203,7 @@ Where:
 - Class `ref` defines a reference link.
 - Special reference class defines the kind of reference, eg. `foo`.
 - ID has the same name as the special reference. Never use bare numerical IDs!
+- The href creates a bookmark, it allows users to create a link to that reference.
 - The text inside the link has a "presentation" form of the ID.
 
 Watch out for:
@@ -212,6 +211,7 @@ Watch out for:
 - Don't use non-standard numerals in IDs. 
 - Prefer to name references after pre-existing systems, such as `pts-cs`, `nya`, etc. See if you can determine what the translator based their numbers on.
 - If using a unique system, add the details to `paragraphs.json`.
+- If adding authors, prefer four-letter abbreviations.
 
 <details>
  <summary>EXAMPLE FROM SN4.13</summary>
