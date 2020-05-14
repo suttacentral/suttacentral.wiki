@@ -184,14 +184,34 @@ For example, on the Access to Insight website Thanissaro Bhikkhu's translation o
 
 The below gives an example of the types of elements and classes often used when marking up the main text of a sutta. It shows:
 
-- paragraph reference IDs can be added with the `<a>` element: `<a class='sc' id='sc1'></a>` and `<a class='pts_pn'
-id='sn.i.111'></a>` in this case.
 - the stock phrase "Thus have I heard" is wrapped with `<span class='evam'>`
 - verses are wrapped in `<blockquote class='gatha'>`
 - speakers in a text are wrapped in `<p class='speaker'>`
 - `<footer>` is used to contain any meta information about the translation. The information given in this area can vary considerably and will primarily depend on what the translator would like to have included, however at the very minimum should give the translator's name/alias wrapped in `<span
 class='author'>` and if at all possible a publication year wrapped in `<span
 class='publication-date'>`.
+
+#### Paragraph references
+
+If the original text contains paragraph references, keep them. Such references must take the form:
+
+```
+<a class='ref foo' id='foo123'>Foo 123</a>
+```
+
+Where:
+
+- `<a>` defines a link
+- Class `ref` defines a reference link.
+- Special reference class defines the kind of reference, eg. `foo`.
+- ID has the same name as the special reference. Never use bare numerical IDs!
+- The text inside the link has a "presentation" form of the ID.
+
+Watch out for:
+
+- Don't use non-standard numerals in IDs. 
+- Prefer to name references after pre-existing systems, such as `pts-cs`, `nya`, etc. See if you can determine what the translator based their numbers on.
+- If using a unique system, add the details to `paragraphs.json`.
 
 <details>
  <summary>EXAMPLE FROM SN4.13</summary>
