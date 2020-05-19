@@ -7,7 +7,7 @@
 - [Other Notes](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#other-notes)
 
 
-<br>
+
 
 ## Basic structure templates
 
@@ -143,30 +143,30 @@ The following is a full list of debaked range-suttas. If a range-sutta is not on
 
 <details>
 <summary><b>Debaked range-sutta list</b></summary>
-Anguttara ones and twos (except an1.378-393 and an2.230-279)<br>
-an3.156-162<br>
-an3.163-182<br>
-an11.22-29<br>
-sn12.83-92<br>
-sn12.93-213<br>
-sn23.23-33<br>
-sn23.35-45<br>
-sn33.11-15<br>
-sn33.16-20<br>
-sn33.51-54<br>
-sn35.33-42<br>
-sn35.43-51<br>
-sn43.14-43<br>
-sn45.104-108<br>
-sn45.110-114<br>
-sn45.116-120<br>
+Anguttara ones and twos (except an1.378-393 and an2.230-279)
+an3.156-162
+an3.163-182
+an11.22-29
+sn12.83-92
+sn12.93-213
+sn23.23-33
+sn23.35-45
+sn33.11-15
+sn33.16-20
+sn33.51-54
+sn35.33-42
+sn35.43-51
+sn43.14-43
+sn45.104-108
+sn45.110-114
+sn45.116-120
 
 </details>
 
 
 
 
-<br><br>
+
 ## Sutta IDs
 
 It is essential that sutta IDs and file names correspond to [SuttaCentral's numbering system](https://suttacentral.net/numbering). Some translations may have been translated from sources that have some variations in numbering, so where necessary it is important to align them with SuttaCentral in order for the texts to match correctly.
@@ -231,28 +231,28 @@ clearly comprehending.</p>
 and addressed him in verse:</p>
 <blockquote class='gatha'>
 <p><a class='sc' id='sc3'></a> “Do you lie down in a daze or drunk on 
-poetry?<br>
-Don’t you have sufficient goals to meet?<br>
-Alone in a secluded lodging<br>
+poetry?
+Don’t you have sufficient goals to meet?
+Alone in a secluded lodging
 Why do you sleep with a drowsy face?”</p>
 </blockquote>
 <p class='speaker'>The Blessed One:</p>
 <blockquote class='gatha'>
-<p><a class='sc' id='sc4'></a> “I do not lie in a daze or drunk on poetry;<br>
-Having reached the goal, I am rid of sorrow.<br>
-Alone in a secluded lodging<br>
+<p><a class='sc' id='sc4'></a> “I do not lie in a daze or drunk on poetry;
+Having reached the goal, I am rid of sorrow.
+Alone in a secluded lodging
 I lie down full of compassion for all beings.</p>
-<p><a class='sc' id='sc5'></a> “Even those with a dart stuck in the breast<br>
-Piercing their heart moment by moment—<br>
+<p><a class='sc' id='sc5'></a> “Even those with a dart stuck in the breast
+Piercing their heart moment by moment—
 Even these here, stricken, get to sleep; <a class='pts_pn' 
-id='sn.i.111'></a><br>
-So why should I not get to sleep<br>
+id='sn.i.111'></a>
+So why should I not get to sleep
 When my dart has been drawn out?</p>
-<p><a class='sc' id='sc6'></a> “I do not lie awake in dread,<br>
-Nor am I afraid to sleep.<br>
-The nights and days do not afflict me,<br>
-I see for myself no decline in the world.<br>
-Therefore I can sleep in peace,<br>
+<p><a class='sc' id='sc6'></a> “I do not lie awake in dread,
+Nor am I afraid to sleep.
+The nights and days do not afflict me,
+I see for myself no decline in the world.
+Therefore I can sleep in peace,
 Full of compassion for all beings.”</p>
 </blockquote>
 <p>Then Mara the Evil One … disappeared right there.</p>
@@ -282,7 +282,7 @@ href='http://www.wisdompubs.org/terms-use'>Wisdom Publications</a>.</p>
 
 </details>
 
-<br>
+
 
 #### .add
 
@@ -322,7 +322,7 @@ for paying respect.”</p>
 </details>
 
 
-<br>
+
 
 #### the `lang` attribue
 
@@ -361,11 +361,11 @@ of pleasure, to them ye should answer: ‘Yea.’
 
 </details>
 
-<br>
+
 
 For more examples, browse through [SuttaCentral's 65,000+ legacy text files](https://github.com/suttacentral/sc-data/tree/html-clean5/html_text).
 
-<br>
+
 
 ### Element and class list
 
@@ -387,7 +387,7 @@ For descriptions of SuttaCentral's different classes see [this test page](https:
 <blockquote class='gatha'>
 <blockquote class='uddanagatha'>
 <blockquote>
-<br>
+
 <b>
 <cite class='book' translate='no'>
 <h3 class='add'>
@@ -429,7 +429,7 @@ For descriptions of SuttaCentral's different classes see [this test page](https:
 
 </details>
 
-<br><br>
+
 ## Attribute order
 
 With the aim of maintaining markup that's easy to read and batch manipulate [Code Guide's recommended attribute order](https://codeguide.co/#html-attribute-order) has been adopted:
@@ -442,7 +442,7 @@ With the aim of maintaining markup that's easy to read and batch manipulate [Cod
 - role, aria-*
 
 
-<br><br>
+
 ## Punctuation
 
 SuttaCentral cares about typography and using correct punctuation is part of that ([further reading for the keen](https://alistapart.com/article/typography/)).
@@ -455,6 +455,6 @@ Some common things to watch for:
 - **Apostrophes and quote marks** - Straight single (`'`) and double (`"`) quote marks should be replaced with curved or angular quote marks appropriate for the language.
 - **Hyphens (`-`), en dashes (`–`) & em dashes (`—`)** - again correct usage will be language specific.
 
-<br><br>
+
 ## Other Notes
 - SC uses single quotes (`'`) for attributes across all its HTML.
