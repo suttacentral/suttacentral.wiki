@@ -6,23 +6,17 @@
 - [Punctuation](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#punctuation)
 - [Other Notes](https://github.com/suttacentral/suttacentral/wiki/Legacy-text-coding-guide-(working-draft)#other-notes)
 
-
-
-
 ## Basic structure templates
 
 > **NOTE:** The templates given in this section are currently subject to amendment in relation to [a proposal for developing Adaptive views](https://github.com/suttacentral/suttacentral/issues/1600)
 
 There are three main kinds sutta you'll encounter:
 
-* a straightforward single sutta, eg. an10.219;
+* a simple sutta, eg. an10.219;
 * a "baked" range-sutta that contains several suttas (often highly abbreviated), but is taken as one whole sutta. eg. sn12.72-81.
 * a "debaked" range-sutta in which several suttas have been grouped together in one text, but the individual suttas can stand independently and are marked up individually by being wrapped in `<article>` and given a `.sutta-title` in their heading tags, eg. an1.21-30.
 
 More on SC's HTML guiding principles can be found on its [dedicated wiki page](https://github.com/suttacentral/suttacentral/wiki/HTML-structure:-template-&-guiding-principles), but the expandable boxes below give the basic structural templates used for these different types of suttas.
-
-
-
 
 <details>
  <summary><b>Single sutta template</b></summary>
@@ -133,40 +127,6 @@ More on SC's HTML guiding principles can be found on its [dedicated wiki page](h
 
 </details>
 
-
-
------
-
-
-
-The following is a full list of debaked range-suttas. If a range-sutta is not on this list it should be treated as a "baked" range-sutta.
-
-<details>
-<summary><b>Debaked range-sutta list</b></summary>
-Anguttara ones and twos (except an1.378-393 and an2.230-279)
-an3.156-162
-an3.163-182
-an11.22-29
-sn12.83-92
-sn12.93-213
-sn23.23-33
-sn23.35-45
-sn33.11-15
-sn33.16-20
-sn33.51-54
-sn35.33-42
-sn35.43-51
-sn43.14-43
-sn45.104-108
-sn45.110-114
-sn45.116-120
-
-</details>
-
-
-
-
-
 ## Sutta IDs
 
 It is essential that sutta IDs and file names correspond to [SuttaCentral's numbering system](https://suttacentral.net/numbering). Some translations may have been translated from sources that have some variations in numbering, so where necessary it is important to align them with SuttaCentral in order for the texts to match correctly.
@@ -175,21 +135,16 @@ For example, on the Access to Insight website Thanissaro Bhikkhu's translation o
 
 ## Body elements and classes
 
-### Examples
-
-
-#### Common elements & classes
+### Common elements & classes
 
 The below gives an example of the types of elements and classes often used when marking up the main text of a sutta. It shows:
 
 - the stock phrase "Thus have I heard" is wrapped with `<span class='evam'>`
 - verses are wrapped in `<blockquote class='gatha'>`
-- speakers in a text are wrapped in `<p class='speaker'>`
-- `<footer>` is used to contain any meta information about the translation. The information given in this area can vary considerably and will primarily depend on what the translator would like to have included, however at the very minimum should give the translator's name/alias wrapped in `<span
-class='author'>` and if at all possible a publication year wrapped in `<span
-class='publication-date'>`.
+- speakers in a text are wrapped in `<span class='speaker'>`
+- `<footer>` is used to contain any meta information about the translation. This is an unstructured field, however at the minimum it should give the translator's name/alias wrapped in `<span class='author'>` and a publication year wrapped in `<span class='publication-date'>`. It should also include license details.
 
-#### Paragraph references
+### Paragraph references
 
 If the original text contains paragraph references, keep them. Such references must take the form:
 
@@ -201,24 +156,27 @@ Where:
 
 - `<a>` defines a link
 - Class `ref` defines a reference link.
-- Special reference class defines the kind of reference, eg. `foo`.
+- Special reference class defines the kind of reference, eg. `foo`. Use `sc` if no more meaningful number exists.
 - ID has the same name as the special reference. Never use bare numerical IDs!
 - The href creates a bookmark, it allows users to create a link to that reference.
 - The text inside the link has a "presentation" form of the ID.
 
 Watch out for:
 
-- Don't use non-standard numerals in IDs. 
+- Don't use non-standard numerals (Thai, Chinese …) in IDs. 
+- Don’t leave a space after or between reference tags.
 - Prefer to name references after pre-existing systems, such as `pts-cs`, `nya`, etc. See if you can determine what the translator based their numbers on.
 - If using a unique system, add the details to `paragraphs.json`.
 - If adding authors, prefer four-letter abbreviations.
+- If referring to Pali Text Society editions, it is imperative to determine whether it is the Pali source (`pts-vp-pli`), a translation (`pts-vp-en`), or, in the case of the Vinaya or DN, the section number (`pts-cs`).
+- Never use Roman numerals for volumes. After all, what did the Romans ever do for us?
 
 <details>
  <summary>EXAMPLE FROM SN4.13</summary>
 
 ```html
 …
-<p><a class='sc' id='sc1'></a><span class='evam'>Thus have I heard</span>. On 
+<p><a class='ref sc' id='sc1' href='#sc1'>SC 1</a><span class='evam'>Thus have I heard</span>. On 
 one occasion the Blessed One was dwelling at Rajagaha in the Maddakucchi Deer 
 Park. Now on that occasion the Blessed One’s foot had been cut by a stone 
 splinter. Severe pains assailed the Blessed One—bodily feelings that were 
@@ -227,10 +185,10 @@ endured them, mindful and clearly comprehending, without becoming distressed.
 Then the Blessed One had his outer robe folded in four, and he lay down on his 
 right side in the lion posture with one leg overlapping the other, mindful and 
 clearly comprehending.</p>
-<p><a class='sc' id='sc2'></a>Then Mara the Evil One approached the Blessed One 
+<p><a class='ref sc' id='sc2' href='#sc2'>SC 2</a>Then Mara the Evil One approached the Blessed One 
 and addressed him in verse:</p>
 <blockquote class='gatha'>
-<p><a class='sc' id='sc3'></a> “Do you lie down in a daze or drunk on 
+<p><a class='ref sc' id='sc3' href='#sc3'>SC 3</a>“Do you lie down in a daze or drunk on 
 poetry?
 Don’t you have sufficient goals to meet?
 Alone in a secluded lodging
@@ -238,17 +196,17 @@ Why do you sleep with a drowsy face?”</p>
 </blockquote>
 <p class='speaker'>The Blessed One:</p>
 <blockquote class='gatha'>
-<p><a class='sc' id='sc4'></a> “I do not lie in a daze or drunk on poetry;
+<p><a class='ref sc' id='sc4' href='#sc4'>SC 4</a>“I do not lie in a daze or drunk on poetry;
 Having reached the goal, I am rid of sorrow.
 Alone in a secluded lodging
 I lie down full of compassion for all beings.</p>
-<p><a class='sc' id='sc5'></a> “Even those with a dart stuck in the breast
+<p><a class='ref sc' id='sc5' href='#sc5'>SC 5</a> “Even those with a dart stuck in the breast
 Piercing their heart moment by moment—
-Even these here, stricken, get to sleep; <a class='pts_pn' 
-id='sn.i.111'></a>
+Even these here, stricken, get to sleep; <a class='ref pts-vp-pli' 
+id='pts-vp-pli1.111' href='#pts-vp-pli1.111'>PTS vp Pali 1.111</a>
 So why should I not get to sleep
 When my dart has been drawn out?</p>
-<p><a class='sc' id='sc6'></a> “I do not lie awake in dread,
+<p><a class='ref sc' id='sc6' href='#sc6'>SC 6</a>“I do not lie awake in dread,
 Nor am I afraid to sleep.
 The nights and days do not afflict me,
 I see for myself no decline in the world.
@@ -278,42 +236,28 @@ href='http://www.wisdompubs.org/terms-use'>Wisdom Publications</a>.</p>
 …
 ```
 
-
-
 </details>
 
 
 
-#### .add
+### `.add`
 
 The `add` class is used to style notes and clarifications a translator has added to a text.
 
 <details>
- <summary>EXAMPLES FROM SN35.56 & MN95</summary>
+ <summary>Examples from SN 35.56 & MN 95</summary>
 
 
 ```html
-<p><a class='sc' id='sc1'></a>… “Venerable sir, how should one know, how 
-should one see, for the taints to be abandoned?… for the taints to be 
-uprooted?… for the underlying tendencies to be abandoned?… for the 
-underlying tendencies to be uprooted?”</p>
-<p><a class='sc' id='sc2'></a>“Bhikkhu, when one knows and sees the eye as 
-nonself, the underlying tendencies are uprooted. When one knows and sees forms 
-as nonself … <span class='add'>all as above</span> … When one knows and 
-sees thus, bhikkhu, the underlying tendencies are uprooted.”</p>
+<p><a class='ref sc' id='sc1' href='#sc1'>SC 1</a>… “Venerable sir, how should one know, how should one see, for the taints to be abandoned?… for the taints to be uprooted?… for the underlying tendencies to be abandoned?… for the underlying tendencies to be uprooted?”</p>
+<p><a class='ref sc' id='sc2' href='#sc2'>SC 2</a>“Bhikkhu, when one knows and sees the eye as nonself, the underlying tendencies are uprooted. When one knows and sees forms as nonself … <span class='add'>all as above</span> … When one knows and sees thus, bhikkhu, the underlying tendencies are uprooted.”</p>
 ```
 
 In the following example the `add` class has been used to replace square brackets the translator has used to mark a clarifying addition they've made.
 
 ```html
-<p><a class='sc' id='sc54'></a>“But what, Master Gotama, is most helpful for 
-paying respect? We ask Master Gotama about the thing most helpful for paying 
-respect.”</p>
-<p><a class='sc' id='sc55'></a>“Visiting is most helpful for paying respect, 
-Bhāradvāja. If one does not visit <span class='add'>a teacher</span>, one 
-will not pay respect to him; but because one visits <span class='add'>a
-teacher</span>, one pays respect to him. That is why visiting is most helpful 
-for paying respect.”</p>
+<p><a class='ref sc' id='sc54' href='#sc54'>SC 54</a>“But what, Master Gotama, is most helpful for paying respect? We ask Master Gotama about the thing most helpful for paying respect.”</p>
+<p><<a class='ref sc' id='sc55' href='#sc55'>SC 55</a>“Visiting is most helpful for paying respect, Bhāradvāja. If one does not visit <span class='add'>a teacher</span>, one will not pay respect to him; but because one visits <span class='add'>a teacher</span>, one pays respect to him. That is why visiting is most helpful for paying respect.”</p>
 ```
 
 
@@ -324,13 +268,13 @@ for paying respect.”</p>
 
 
 
-#### the `lang` attribue
+### The `lang` attribute
 
 Untranslated words (most typically Pali, or Sanskrit root language words) are wrapped in `<i lang='pli'
 translate='no'>` (the value of the `lang` attribute will use the [iso-639-3 code](https://www.wikiwand.com/en/ISO_639:a) for the relevant root language eg. `san`, and the 639-1 code for non-root languages in most cases)
 
 <details>
- <summary>EXAMPLE FROM DN29</summary>
+ <summary>Example from DN 29</summary>
 
 ```html
 <p>Firstly, Cunda, when a brother, aloof from sensuous appetites, aloof from 
@@ -363,15 +307,15 @@ of pleasure, to them ye should answer: ‘Yea.’
 
 
 
-For more examples, browse through [SuttaCentral's 65,000+ legacy text files](https://github.com/suttacentral/sc-data/tree/html-clean5/html_text).
+For more examples, browse through [SuttaCentral’s 65,000+ legacy text files](https://github.com/suttacentral/sc-data/tree/html-clean5/html_text).
 
 
 
 ### Element and class list
 
-The following is a list of typical HTML elements and classes used to code suttas for SuttaCentral which has been generated from markup of English legacy sutta files (to minimize duplication and clutter the elements given in the above structural templates, some infrequently used elements, and anomalous examples have been removed).
+The following is a list of HTML elements and classes used to code suttas for SuttaCentral. It has been generated from markup of English legacy sutta files. To minimize duplication the elements given in the above structural templates, some infrequently used elements, and anomalous examples have been removed.
 
-For descriptions of SuttaCentral's different classes see [this test page](https://suttacentral.net/zz3/zz/test).
+For descriptions of SuttaCentral’s different classes see [this test page](https://suttacentral.net/zz3/zz/test).
 
 <details>
  <summary>Elements & classes</summary>
@@ -386,7 +330,7 @@ For descriptions of SuttaCentral's different classes see [this test page](https:
 <a rel='license' href='…'>
 <blockquote class='gatha'>
 <blockquote class='uddanagatha'>
-<blockquote>
+
 
 <b>
 <cite class='book' translate='no'>
@@ -429,10 +373,9 @@ For descriptions of SuttaCentral's different classes see [this test page](https:
 
 </details>
 
-
 ## Attribute order
 
-With the aim of maintaining markup that's easy to read and batch manipulate [Code Guide's recommended attribute order](https://codeguide.co/#html-attribute-order) has been adopted:
+With the aim of maintaining markup that’s easy to read and batch manipulate [Code Guide's recommended attribute order](https://codeguide.co/#html-attribute-order) has been adopted:
 
 - class
 - id, name
@@ -440,8 +383,6 @@ With the aim of maintaining markup that's easy to read and batch manipulate [Cod
 - src, for, type, href, value
 - title, alt
 - role, aria-*
-
-
 
 ## Punctuation
 
@@ -453,8 +394,14 @@ Some common things to watch for:
 
 - **Ellipses (`…`)** - The ellipse character ought to be used rather than three dots (`...`).
 - **Apostrophes and quote marks** - Straight single (`'`) and double (`"`) quote marks should be replaced with curved or angular quote marks appropriate for the language.
-- **Hyphens (`-`), en dashes (`–`) & em dashes (`—`)** - again correct usage will be language specific.
-
+- Use dashes correctly. No dash takes a space on either side. Use per language varies somewhat, but this is the SC standard for English & Pali. Only do it differently if you are sure your language uses different conventions.
+   - Hyphen (-) joins usually-separated words.
+   - en dash (–) spans a range, usually of numbers: 22–27.
+   - em dash (—) sets apart a clause of a sentence—like this—to articulate and avoid ambiguity.
 
 ## Other Notes
+
 - SC uses single quotes (`'`) for attributes across all its HTML.
+- Never set headings or anything else in UPPERCASE. Use Capital Case.
+- All texts must be processed with HTML Tidy before publication, and must display zero errors or warnings.
+- Always set text with one line per block element. Never insert extra new lines.
