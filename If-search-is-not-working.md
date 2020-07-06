@@ -10,7 +10,7 @@ Filesystem     1K-blocks     Used Available Use% Mounted on
 ...
 ```
 
-If Use% for `/` is very high, like nearly 100%, then it's possible Elasticsearch is pitching a fit due to a lack of disk space to work with. Freeing up disk space is outside the scope of this page.
+If Use% for `/` is very high, like nearly 100%, then it's possible Elasticsearch is pitching a fit due to a lack of disk space to work with. Freeing up disk space is outside the scope of this page, it usually comes down to using `ncdu` to try and figure out what has munched all the disk space, and then how to safely free that space.
 
 
 Next, try running the following:
