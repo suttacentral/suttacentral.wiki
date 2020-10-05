@@ -310,6 +310,20 @@ of pleasure, to them ye should answer: ‘Yea.’
 For more examples, browse through [SuttaCentral’s 65,000+ legacy text files](https://github.com/suttacentral/sc-data/tree/html-clean5/html_text).
 
 
+### Publication Date
+
+As much as possible we try to include a publication year in the footer of each text within `<span class='publication-date'>` tags. If the publication year is available for a text, or can easily be discovered, please include it. 
+
+<details>
+ <summary>Example from AN 3.99</summary>
+
+```html
+<p>©<span class='publication-date'>1998</span> <span class='author'>Thanissaro Bhikkhu</span>. The text of this page ("Lonaphala Sutta: The Salt Crystal", by Thanissaro Bhikkhu) is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License. To view a copy of the license, visit http://creativecommons.org/licenses/by-nc/4.0/. Documents linked from this page may be subject to other restrictions. Transcribed from a file provided by the translator. Last revised for Access to Insight on 30 November 2013.</p>
+<p>Retrieved from http://www.accesstoinsight.org/tipitaka/an/an03/an03.099.than.html</p>
+<p>Prepared for SuttaCentral by <span class='editor'>Blake Walsh</span>.</p>
+</footer>
+```
+</details>
 
 ### Element and class list
 
