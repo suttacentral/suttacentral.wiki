@@ -168,6 +168,8 @@ So what is best? This is a problem arising from the complex Tipitaka hierarchy, 
 
 So **we should have only one `<h1>` per page**. Normally this is a sutta title, but in vagga-suttas it is the vagga title. And vagga-suttas would use `<h2>` for the sutta title.
 
+BTWs, never use `<a>` elements in headings.
+
 ### Use `class` (not `id`), with values in Pali, for all supertitle structural info
 
 As intimated above, there is a correspondence between the section levels found in text files and the sidebar. Further, there is a correspondence with the supertitles, especially in light of [plans to markup up navigation in supertitles for segmented texts](https://github.com/suttacentral/suttacentral/issues/1322).
