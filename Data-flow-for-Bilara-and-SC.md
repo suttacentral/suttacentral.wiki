@@ -2,7 +2,7 @@
 
 ⏬
 
-### 2. User is ready to publish, hits <kbd>publish</kbd> button on Bilara, the relevant work is copied to `ready_to_publish` branch of `bilara-data`
+### 2. User is ready to publish, hits <kbd>publish</kbd> button on Bilara, the relevant work is copied to a new branch branch of `bilara-data`
 
 This also triggers a message for the Admins, who will review the work. 
 
@@ -18,14 +18,14 @@ This also triggers a message for the Admins, who will review the work.
 
 ⏬
 
-### 4. Making any changes to `published` triggers automatic copying of data to `sc-data`
+### 4. Making any changes to `published` triggers automatic copying of data to `sc-data/sc_bilara_data`.
 
 - If something is in `published` it should be on the website.
 - At this point, apply transformation of nilakkhana: https://github.com/suttacentral/suttacentral/issues/1590
 
 ⏬
 
-### 5. Load `sc-data` to ArangoDB
+### 5. Load `sc-data/sc_bilara_data` to ArangoDB
 
 ⏬
 
