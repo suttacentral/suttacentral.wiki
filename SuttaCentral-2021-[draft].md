@@ -90,3 +90,17 @@ There's a long list of changes here if you're into details. This mainly covers t
 
 https://github.com/suttacentral/suttacentral/issues/1592
 
+## Remaining bugs
+
+There are of course some bugs remaining. At a certain point you just have to get it out there! Here are some issues you may notice.
+
+- Some suttaplexes do not show translated title
+- Text highlighting is not fully implemented, especially for Vinaya
+- Back button is not always working
+- Localized static pages are not updated.
+- Reference data for segmented texts is not fully working
+
+If you see any issues not found here, let us know.
+
+
+
