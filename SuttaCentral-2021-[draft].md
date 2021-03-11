@@ -12,13 +12,13 @@ SC 2021 brings with it a major set of changes, and I'll try to summarize them he
 
 ## Team
 
-The core developers are Hongda, who has built most of the front end, and Blake, who is resonsible for our translation app, Bilara. In addition, we engaged our friends in Poland, STXnext once more, for two separate periods: in mid-2020 to build the text-integrity scripts, and in late 2020-early 2021 to help us complete the new site.
+The core developers are Hongda, who has built most of the front end, and Blake, who is responsible for our translation app, Bilara. In addition, we engaged our friends in Poland, STXnext, once more, for two separate periods: in mid-2020 to build the text-integrity scripts, and in late 2020-early 2021 to help us complete the new site.
 
 There are too many other helpers to mention all here, but I cannot omit Karl, who has done incredible work on SC Voice and has helped in SC in many ways; Sabbamitta, who in addition to her translation work is a dedicated assistant and tester for both Karl and SC; and Aminah, who managed the legacy texts and much else. Thanks so much to these and the many others who have made it possible.
 
 ## Home page
 
-The first impression: you'll see a redesigned Home page. It looks prettier and has a better presentation of information. Most important, we now foreground the Tipitaka itself as the starting point for navigation.
+The first impression: you'll see a redesigned Home page. It looks prettier and most important, we now foreground the Tipitaka itself as the starting point for navigation.
 
 You'll also see the black bar at the top of the page. On the left are breadcrumbs. On the right are the familiar search and overflow menu. These have both had a nice redesign! You can change the site language from here. This will, as with the old site, make translations in your language appear, and will show the site in your language if it has been translated. We've added pretty good support for German, and more languages will be coming soon. 
 
@@ -36,7 +36,7 @@ So our navigation is now entirely based on "cards". This greatly simplifies the 
 
 There is always a loss with change, and the new design means that we can no longer go from one point directly to any other point, as is possible with the sidebar. Nevertheless, the cards and breadcrumbs used together make navigation much clearer, and there is rarely more then a click or two extra to get where you want.
 
-I'm not sure if anyone will lament the passing of the sidebar, but before you ask, no it's not possible to have both. It's too complicated. If you want to keep using the sidebar, you'll have to fork our old version and run it yourself.
+I'm not sure if anyone will lament the passing of the sidebar, but before you ask: no it's not possible to have both. It's too complicated. If you want to keep using the sidebar, you'll have to fork our old version and run it yourself.
 
 ## Suttaplex
 
@@ -61,9 +61,12 @@ The interface for the Pali lookup is also changed. we use a bottom sheet rather 
 After two years without updates (!) we have added a *lot* of new content.
 
 - Ven Brahmali's Vinaya translation is mostly published. For the first time, we have a truly modern, segmented translation of the Vinaya. This is a landmark achievement by Ven Brahmali, and will mark a new era in Vinaya studies.
-- Charles Patton has been creating segmented editions of Agama suttas and translating them, and they make their first appearance. 
-- Sabbamitta's German translations. Our most capable and diligent volunteer has been creating an impressive body of work in German translation.
-- My translations are also updated, with many adjustments and corrections, and the addition of translations for Therigatha, Theragatha, Itivuttaka, Udana, Khuddakapatha, and Dhammapada. 
+- Charles Patton has been creating segmented editions of Chinese Āgama suttas and translating them, and they make their first appearance. 
+- New translations created in Bilara:
+    - German translations by Sabbamitta
+    - Portuguese tranmslations by Gabriel and Marco
+    - Japanese translations by Kaz.
+- My translations are also updated, with many adjustments and corrections, and the addition of translations for Therigatha, Theragatha, Itivuttaka, Udana, Khuddakapatha, and Dhammapada. The Sutta Nipāta is underway!
 - There are also many new legacy translations, particularly in Bengali.
 
 ## Design
@@ -94,13 +97,17 @@ https://github.com/suttacentral/suttacentral/issues/1592
 
 There are of course some bugs remaining. At a certain point you just have to get it out there! Here are some issues you may notice.
 
-- Some suttaplexes do not show translated title
-- Text highlighting is not fully implemented, especially for Vinaya
 - Back button is not always working
 - Localized static pages are not updated.
 - Reference data for segmented texts is not fully working
 
 If you see any issues not found here, let us know.
 
+## Roadmap
 
+This is not the end! The main plans for the next year include:
+
+- Update search
+- Expand translation projects using Bilara
+- Build a “publications” portal with export as books and epubs.
 
