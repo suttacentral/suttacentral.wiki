@@ -18,7 +18,7 @@ There are too many other helpers to mention all here, but I cannot omit Karl, wh
 
 ## Home page
 
-The first impression: you'll see a redesigned Home page. It looks prettier and most important, we now foreground the Tipitaka itself as the starting point for navigation.
+The first impression: you'll see a redesigned Home page. We now foreground the Tipitaka itself as the starting point for navigation.
 
 You'll also see the black bar at the top of the page. On the left are breadcrumbs. On the right are the familiar search and overflow menu. These have both had a nice redesign! You can change the site language from here. This will, as with the old site, make translations in your language appear, and will show the site in your language if it has been translated. We've added pretty good support for German, and more languages will be coming soon. 
 
@@ -35,8 +35,6 @@ So our navigation is now entirely based on "cards". This greatly simplifies the 
 - Sometimes links to essays or navigation shortcuts.
 
 There is always a loss with change, and the new design means that we can no longer go from one point directly to any other point, as is possible with the sidebar. Nevertheless, the cards and breadcrumbs used together make navigation much clearer, and there is rarely more then a click or two extra to get where you want.
-
-I'm not sure if anyone will lament the passing of the sidebar, but before you ask: no it's not possible to have both. It's too complicated. If you want to keep using the sidebar, you'll have to fork our old version and run it yourself.
 
 ## Suttaplex
 
@@ -69,13 +67,22 @@ After two years without updates (!) we have added a *lot* of new content.
 - My translations are also updated, with many adjustments and corrections, and the addition of translations for Therigatha, Theragatha, Itivuttaka, Udana, Khuddakapatha, and Dhammapada. The Sutta Nipāta is underway!
 - There are also many new legacy translations, particularly in Bengali.
 
+For stats nerds, here are some of our current numbers for Tipitaka texts and translations. Numbers are approximate (because counting things is hard):
+
+- number of words: 50,000,000
+- number of texts (total): 78,000
+- number of texts (root, i.e. Pali, ancient Chinese, Tibetan, Sanskrit): 13,500
+- number of contributing translators: 300
+- number of languages: 47
+- percentage of texts in Bilara JSON vs. legacy HTML: 20%
+
 ## Design
 
-I've been working on website design since our 2012 edition, and I finally feel like I may have a handle on it. The new design is more open and forward, it gives more to the user. 
+I've been working on website design since our 2012 edition, and I finally feel like I may have a handle on it. The new design is more open and forward; it gives more to the user. 
 
 In terms of typography, I have moved away from the Material Design grid-based method to a more traditional typographic approach using relative units. This, I think, gives texts more room to breathe.
 
-We're also introducing variable fonts. In fact currently we're beta testing variable Skolar fonts with the foundry, Rosetta. This gives us a lot more control over the appearance of text. You'll see, for example, that the breadcrumbs and toolbar use a compressed font, which helps prevent overflow on mobile screens.
+We're also introducing variable fonts, testing the variable Skolar fonts with the foundry, Rosetta. This gives us a lot more control over the appearance of text. You'll see, for example, that the breadcrumbs and toolbar use a compressed width, which helps prevent overflow on mobile screens.
 
 ## Tech
 
@@ -100,6 +107,7 @@ There are of course some bugs remaining. At a certain point you just have to get
 - Back button is not always working
 - Localized static pages are not updated.
 - Reference data for segmented texts is not fully working
+- Chinese lookup is not working
 
 If you see any issues not found here, let us know.
 
@@ -110,4 +118,3 @@ This is not the end! The main plans for the next year include:
 - Update search
 - Expand translation projects using Bilara
 - Build a “publications” portal with export as books and epubs.
-
