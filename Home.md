@@ -10,7 +10,9 @@ As of April 2021, we will aim for the following schedule. Translators are workin
 - **Tuesday**
     - Close all PRs in suttacentral and bilara-data 
     - push to staging
-- **Wednesday**: All being well, push to production
+- **Wednesday**: 
+    - All being well, push to production
+    - Note changes on meta / updates category of Discourse.
 - **Thursday**: team meeting using Jitsi, 8pm Sydney time.
 
 
