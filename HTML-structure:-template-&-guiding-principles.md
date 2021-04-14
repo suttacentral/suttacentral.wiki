@@ -199,20 +199,20 @@ A naturally occurring result of the above structure is that it makes the use of 
 
 The following is a complete list of SC's "debaked" range-suttas (ie. meaningfully split into individual suttas using `<article id='X'>` as given in this template):
 
-Anguttara ones and twos (except an1.378-393 and an2.230-279)<br>
-an3.156-162<br>
-an3.163-182<br>
-an11.22-29<br>
-sn12.83-92<br>
-sn12.93-213<br>
-sn23.23-33<br>
-sn23.35-45<br>
-sn33.11-15<br>
-sn33.16-20<br>
-sn33.51-54<br>
-sn35.33-42<br>
-sn35.43-51<br>
-sn43.14-43<br>
-sn45.104-108<br>
-sn45.110-114<br>
-sn45.116-120<br>
+- Anguttara ones and twos (except an1.378-393 and an2.230-279)
+- an3.156-162
+- an3.163-182
+- an11.22-29
+- sn12.83-92
+- sn12.93-213
+- sn23.23-33
+- sn23.35-45
+- sn33.11-15
+- sn33.16-20
+- sn33.51-54
+- sn35.33-42
+- sn35.43-51
+- sn43.14-43
+- sn45.104-108
+- sn45.110-114
+- sn45.116-120
