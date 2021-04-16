@@ -393,13 +393,13 @@ Sure! Here are a few.
 
 ### BYO cook
 
-Since the data is “uncooked” you’ll have to figure out how to cook it. You can roll your own solution, or use our Bilara i/o script, which extracts the data into any form you like. You can, for example, pull all the data for MN into a spreadsheet, delete the columns you don't want, then export it as a text file. A simple regex find/replace will put the text in the markup, and you’re ready to go. If you want a more customized solution, ask us, or work with your own programmers. 
+Since the data is “uncooked” you’ll have to figure out how to cook it. You can roll your own solution, or use our [Bilara i/o script](https://github.com/suttacentral/bilara-data/blob/published/README.md#bilara-io), which extracts the data into any form you like. You can, for example, pull all the data for MN into a spreadsheet, delete the columns you don't want, then export it as a text file. A simple regex find/replace will put the text in the markup, and you’re ready to go. If you want a more customized solution, ask us, or work with your own programmers. 
 
 This might seem like a hassle, but having wrangled tens of thousands of files in HTML, XML, `.docx`, `.odt`, PDF, OCR images, plain text, database export, and just about anything else, I can say with confidence that this way is a heck of a lot easier.
 
 ### Fragility
 
-Since the different kinds of data are maintained in separate files, it is possible that they will get ourt of sync. Someone might edit a file by hand, and suddenly the numbers do not match any more.
+Since the different kinds of data are maintained in separate files, it is possible that they will get out of sync. Someone might edit a file by hand, and suddenly the numbers do not match any more.
 
 We have developed a suite of scripts for parsing and analyzing Bilara texts for various such issues. For example, we check whether the segment numbers are sequential, whether each text segment has HTML, whether the Pali text matches that in the original source files, and so on. 
 
