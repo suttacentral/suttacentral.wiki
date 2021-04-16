@@ -228,7 +228,7 @@ Right, so we start with a lot of information about fonts and styles. This goes o
 <w:t>Oui, Seigneur, répondirent les moines.
 ```
 
-This is by no means unusual, `.docx` files are invariably full of this kind of thing. Why are they like this? To hide complexity from the user. Because they assume their users do not know or care what’s actually in their files, they prioritize short-term convenience over long-term stability, readability, and integrity. Their motivation is not to serve the user, but to keep them buying Microsoft products.
+I promise, I’m not being snarky, I just chose this file at random and this is what I found! This is by no means unusual, `.docx` files are invariably full of this kind of thing. Why are they like this? To hide complexity from the user. Because they assume their users do not know or care what’s actually in their files, they prioritize short-term convenience over long-term stability, readability, and integrity. Their motivation is not to serve the user, but to keep them buying Microsoft products.
 
 That’s why such files are like a frozen TV dinner. One pack, conveniently put together for you by a massive corporation, with everything you need. Just pop it in the microwave and eat it! Best not look to closely at the ingredients list. 
 
