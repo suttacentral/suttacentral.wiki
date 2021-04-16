@@ -1,6 +1,3 @@
-
-
-
 This article is an explainer for the coding format used by SuttaCentral for our texts. Whereas most text is encoded with some kind of **inline markup**, we use **standoff markup**. This way the metadata—information about the text—is separate from the text itself; it “stands off”, ready to be used when needed.
 
 This explainer is intended as a guide for non-technical interested parties, it does not assume any programming knowledge. I hope that it gives some background understanding as to why we do things the way we do, and encourages others to adopt similar methods.
@@ -320,7 +317,8 @@ So, how does it work? Essentially, every “segment” of text is assigned a num
 
 “Segment” is a loose term that approximately means “a small meaningful and translatable span of text”. It might be a sentence, a line of verse, a clause, or a doctrinal statement. Our Pali texts were first segmented automatically relying on punctuation breaks, then manually corrected. We aim for stability, but minor changes are still being made for consistency and accuracy. Since the system is maintained as open-source on Github, there is an indelible public record of all changes, no matter how small.
 
-Here is the same Pali text as above.
+Here is the same Pali text as above. It lives at the following canonical URL:     
+https://github.com/suttacentral/bilara-data/blob/published/root/pli/ms/sutta/mn/mn1_root-pli-ms.json
 
 ```
   "mn1:0.1": "Majjhima Nikāya 1 ",
@@ -343,7 +341,8 @@ The ID is split into two parts:
 
 Notice that the heading information (which is not technically from a manuscript) is assigned a zeroth level number (`:0.1`), while the actual sutta begins at `:1.1`. 
 
-The HTML is kept in a separate file. It looks like this:
+The HTML is kept in a separate file. It lives here:     
+https://github.com/suttacentral/bilara-data/blob/published/html/pli/ms/sutta/mn/mn1_html.json
 
 ```
   "mn1:0.1": "<article id='mn1'><header><ul><li class='division'>{}</li></ul>",
@@ -358,7 +357,9 @@ The HTML is kept in a separate file. It looks like this:
 
 If we want to serve an HTML document on a website, we recombine the two by matching the segment number and inserting text instead of the `{}` placeholder. Sometimes we don’t want HTML, for example if we are creating audio from text. Then we simply omit this step.
 
-And we can now use exactly the same method for the translation:
+And we can now use exactly the same method for the translation, which lives here:    
+https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/mn/mn1_translation-en-sujato.json
+
 
 ```
   "mn1:0.1": "Middle Discourses 1 ",
@@ -375,7 +376,8 @@ This is already super-useful. Now the root and translation use exactly the same 
 
 Another benefit is that we now automatically have a detailed and consistent way of referring to the texts by an ID, comparable to the Biblical “chapter and verse”. And that same reference will apply not only to the Pali, but to any translation!
 
-Let’s enrich it with some more data. In a reference file we have:
+Let’s enrich it with some more data. There is a reference file with the following information, it lives here:    
+https://github.com/suttacentral/bilara-data/blob/published/reference/pli/ms/sutta/mn/mn1_reference.json
 
 ```
   "mn1:1.1": "bj10.2, cck12.1, csp1ed9.1, csp2ed9.1, dr12.1, ms9M_2, msdiv1, ndp9.3, nya1, pts-vp-pli1.1, sc1, sya12.1, vri12.1",
@@ -409,7 +411,8 @@ So far this is working fine for us, but there is definitely room for improvement
 
 A more fundamental limitation is that we have no granularity below the segment level. This means, for example, that references are inexact: they point to the segment, not to the exact letters on which the page breaks. 
 
-For variant readings, we get around this by defining the lemma in the variant:
+For variant readings, we get around this by defining the lemma in the variant:    
+https://github.com/suttacentral/bilara-data/blob/published/variant/pli/ms/sutta/mn/mn1_variant-pli-ms.json
 
 ```
   "mn1:3.2": "pathaviṁ → paṭhaviṁ (bj, sya-all, km, pts1ed)",
