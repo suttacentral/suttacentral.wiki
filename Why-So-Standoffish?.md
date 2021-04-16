@@ -323,7 +323,7 @@ So, how does it work? Essentially, every “segment” of text is assigned a num
 Here is the same Pali text as above.
 
 ```
- "mn1:0.1": "Majjhima Nikāya 1 ",
+  "mn1:0.1": "Majjhima Nikāya 1 ",
   "mn1:0.2": "Mūlapariyāyasutta ",
   "mn1:1.1": "Evaṁ me sutaṁ—",
   "mn1:1.2": "ekaṁ samayaṁ bhagavā ukkaṭṭhāyaṁ viharati subhagavane sālarājamūle. ",
