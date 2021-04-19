@@ -7,6 +7,7 @@ This explainer is intended as a guide for non-technical interested parties, it d
 - [A history of markup](#a-history-of-markup)
 - [The problem with inline markup](#the-problem-with-inline-markup)
 - [`.docx`: an XML TV dinner](#docx-an-xml-tv-dinner)
+- [TEI XML: fine dining](#tei-xml-fine-dining)
 - [(x)HTML: a nice café brunch](#xhtml-a-nice-café-brunch)
 - [The basic problem](#the-basic-problem)
 - [Standoff markup in JSON: fresh raw ingredients](#standoff-markup-in-json-fresh-raw-ingredients)
@@ -19,7 +20,7 @@ This explainer is intended as a guide for non-technical interested parties, it d
 
 Computers use binary code internally, but they need to communicate with humans, who use language expressed with alphabetic characters. So computer terminals were made using characters. It was soon found that bare characters were insufficient, and programmers began to explore ways to enrich the text output of terminals. 
 
-From the 1960s various programming solutions were developed, culminating in “Standard Generalized Markup Language” (SGML), which was adopted as an ISO standard in 1986. SGML uses the now familiar `<angle bracket>` notation. It is a highly complex specification, and in practice is usually superseded by “Extensible Markup Language” (XML), a subset of SGML, and “Hypertext Markup Language” (HTML), which began as a subset but has branched off in some ways. There are other unrelated markup systems in use (for example LaTeX), but I'll concentrate on these.
+From the 1960s various programming solutions were developed, culminating in “Standard Generalized Markup Language” (SGML), which was adopted as an ISO standard in 1986. SGML uses the now familiar `<angle bracket>` notation. It is a highly complex specification, and in practice is usually superseded by “Extensible Markup Language” (XML), a subset of SGML, and “Hypertext Markup Language” (HTML), which began as a subset but has branched off in some ways. There are other unrelated markup systems in use (for example LaTeX), but I'll pass these over.
 
 XML is “extensible” which means that it can be extended and defined by the user per-application. This gives it a lot of flexibility, and today it is widely used for everything from mapping (QML) to images (SVG) to word processing documents (`.docx`, `.odt`), as well as a general data exchange format. With this generalizability comes a large overhead in complexity. It’s fair to say that [XML is used not because it’s great but because it’s there](https://multiversiondocs.blogspot.com/2018/03/the-end-of-xml.html). 
 
@@ -81,7 +82,7 @@ Right, so we start with a lot of information about fonts and styles. This goes o
 <w:vertAlign w:val="baseline"/>
 <w:lang w:val="fr-FR"/>
 </w:rPr>
-<w:t>   
+<w:t>   
 </w:t>
 </w:r>
 <w:r>
@@ -129,7 +130,7 @@ Right, so we start with a lot of information about fonts and styles. This goes o
 <w:vertAlign w:val="baseline"/>
 <w:lang w:val="fr-FR"/>
 </w:rPr>
-<w:t> 
+<w:t> 
 </w:t>
 </w:r>
 <w:r>
@@ -236,9 +237,69 @@ Now, TV dinners have their place. Sure, grab one from time to time. But they’r
 
 Word documents are fine for lots of uses: student essays, corporate letters or internal documents, and so on. But they were never meant for long-term, professional document preservation, and it’s a mistake to keep any serious textual work in this format.
 
-## (x)HTML: a nice café brunch
+## TEI XML: fine dining
 
-I should probably put in an example of TEI XML here, which would be something like “fine restaurant dining”, but for practical purposes I’ll use the source files for the Mahāsaṅgīti (MS) edition of the Pali canon. Now, just as a caveat, I do not have access to the original XML source, only the HTML files served over the web. And these have been processed in various ways. Still, it’s a fair example. Technically the file is HTML, but it contains some XML-style features. These files were produced in the mid-00s, so they don’t use semantic tags introduced in HTML5 (`<nav>`, `<article>`, etc.), which provide a more detailed and clear document structure.
+Here’s an example of a Pali text in TEI format. This was part of Marcus Bingenheimer’s [*A Digital Comparative Edition and Partial Translation of the Shorter Chinese Saṃyukta Āgama (T.100)*](http://buddhistinformatics.chibs.edu.tw/BZA/), and represents an excellent quality of markup.
+
+```
+<head>Sujātasuttaṃ</head>
+        <p>From the VRI Chaṭṭa Saṅgāyana edition. PTS: SN, II, 278. This is part of the text-cluster of BZA (T.100) sutra 001.</p>
+      </div>
+    </front>
+    <body xml:lang="pi">
+      <anchor type="start" xml:id="pts.sn.02.278"/>
+      <div type="parallel">
+        <p>
+          <name type="place">Sāvatthiyaṃ</name>viharati.</p>
+        <p>Atha kho āyasmā <name type="person">sujāto</name>
+            yena bhagavā tenupasaṅkami. Addasā kho bhagavā āyasmantaṃ sujātaṃ dūratova āgacchantaṃ. 
+                        Disvāna bhikkhū āmantesi– “ubhayenevāyaṃ, bhikkhave, kulaputto sobhati– yañca 
+                        abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato, yassa 
+                        catthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajjanti tadanuttaraṃ 
+                        brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja 
+                        viharatī”ti.
+          </p>
+        <p>Idamavoca bhagavā…pe… satthā–</p>
+        <lg>
+          <l>“Sobhati vatāyaṃ bhikkhu, ujubhūtena cetasā;</l>
+          <l>vippayutto visaṃyutto, anupādāya nibbuto;</l>
+          <l>dhāreti antimaṃ dehaṃ, jetvā māraṃ savāhinin”ti.</l>
+        </lg>
+      </div>
+    </body>
+```
+
+Note what’s here: 
+
+- frontmatter is clearly defined. It includes a marked head and source description, which could be marked up more clearly.
+- body includes a reference to PTS edition. However this does not use a TEI semantic tag such as `<ref>`.
+- text is marked as a parallel
+- names of places and persons are labelled, this is handy!
+- Verse uses TEI dedicated markup style
+
+So that's all good, nice and clear. There’s nothing here that couldn’t be done more easily in HTML, though.
+
+The long-standing GRETIL project has digitized many of the available Sanskrit and other texts. The markup style has always been minimal, barely more than plain text. recently they have begun serving TEI versions of their texts. Let’s see what they have! This is from a Sanskrit [Anityasutra](http://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_anityatAsUtra.xml) text.
+
+The text comes with an extensive preamble that describes the markup system. Here is the start of the text.
+
+```
+<body>
+<p>Anityatā-sūtram</p>
+<p>om namaḥ sarvajñāya //</p>
+<p>
+1. evam mayā śrutam, ekasmin samaye bhagavān śrāvastyāṃ viharati sma (
+<hi rend="bold">As 31</hi>
+) jetavane 'nāthapiṇḍasyārāme mahatā bhikṣusaṃghena sārdham ardhatrayodaśabhir bhikṣuśataiḥ //
+</p>
+```
+
+Here the text elements are all `<p>`, and there is nothing to indicate the heading. Again, we find that references do not use semantic `<ref>` tags, but simply render a highlight as bold. Any advantage to this markup is mitigated by the practice of enclosing them in (brackets), meaning that the main text is still polluted with extraneous characters. Moreover, there are paragraph numbers left as just plain text, with no markup to distinguish them. 
+
+So what we’ve learned from here is that TEI isn’t TEI. Of itself, it offers a vastly detailed and sophisticated capability. However in practice the Buddhist texts in TEI may not make use of even the simple and obvious methods of markup references and the like. This is not to criticize these projects, of course: like all of us in the field, we work on a vast range of content with far too little resources. But I suspect that it is generally the case that TEI is best suited for smaller projects requiring intensive markup, such as a diplomatic edition of a manuscript, and offers few if any advantages over HTML for most projects.
+
+## (x)HTML: a nice café brunch
+Now let’s look at the source files for the Mahāsaṅgīti (MS) edition of the Pali canon. As a caveat, I do not have access to the original XML source, only the HTML files served over the web. And these have been processed in various ways. Still, it’s a fair example. Technically the file is HTML, but it contains some XML-style features. These files were produced in the mid-00s, so they don’t use semantic tags introduced in HTML5 (`<nav>`, `<article>`, etc.), which provide a more detailed and clear document structure.
 
 Here’s the first paragraph of MN 1. 
 
@@ -255,7 +316,12 @@ Here’s the first paragraph of MN 1.
     <heading>1.1 Mūlapariyāyasutta</heading>
     <span class="hidden">Mūlapariyāyavagga</span>
     <span class="hidden">Mūlapariyāyasutta</span>
-    <p><a class="msdiv" id="1."></a><a class="ms" id="p_9M_2"></a>Evaṃ me sutaṃ—  ekaṃ samayaṃ bhagavā ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. Tatra kho bhagavā bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, bhikkhave, desessāmi. Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca— </p>
+    <p><a class="msdiv" id="1."></a><a class="ms" id="p_9M_2"></a>
+                Evaṃ me sutaṃ—  ekaṃ samayaṃ bhagavā ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. 
+                Tatra kho bhagavā bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato 
+                paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, bhikkhave, desessāmi. 
+                Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū 
+                bhagavato paccassosuṃ. Bhagavā etadavoca— </p>
 ```
 
 So what do we have? A rudimentary header defining the HTML file. This would have been filled out in the application itself.
@@ -296,7 +362,7 @@ Such files can easily be taken up and re-applied in another context. The applica
         <span>Mūlapariyāyavagga</span>
         <h1>Mūlapariyāyasutta<h1>
     </header>
-    <p><a class="msdiv" id="1."></a><a class="ms" id="p_9M_2"></a><span class='evam'>Evaṃ me sutaṃ</span>—  ekaṃ samayaṃ bhagavā ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. Tatra kho bhagavā bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, bhikkhave, desessāmi. Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca— </p>
+    <p><a class="msdiv" id="1."></a><a class="ms" id="p_9M_2"></a><span class='evam'>Evaṃ me sutaṃ</span>—  ekaṃ samayaṃ bhagavā ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. Tatra kho bhagavā bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, bhikkhave, desessāmi. Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca— </p>
 ```
 
 It’s pretty similar, but eliminates unwanted data, uses modern semantic HTML, and adds some decorative classes; we use class `evam` to style the opening phrase with small-caps. I haven't changed the reference data here, but in our files we have added other references to eg. PTS editions.
