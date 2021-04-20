@@ -406,12 +406,12 @@ https://github.com/suttacentral/bilara-data/blob/published/root/pli/ms/sutta/mn/
   "mn1:1.6": "Bhagavā etadavoca: ",
 ```
 
-Each string of text is a JSON key/value object. There is no style, markup, or anything else, just the text (and punctuation if we are to be finnicky!) 
+Each string of text is a JSON key/value object. There is no style, markup, or anything else, just the text (and punctuation if we are to be finicky!) 
 
 The ID is split into two parts:
 
-- Before the colon is the text identifier. This is a unique identifier for this specific text (usally a sutta): `mn1:`
-- After the colon is the segment identifier. This identies the specific segment, usually a section and segment: `:1.1`
+- Before the colon is the text identifier. This is a unique identifier for this specific text (usually a sutta): `mn1:`
+- After the colon is the segment identifier. This identifies the specific segment, usually a section and segment: `:1.1`
 
 
 Notice that the heading information (which is not technically from a manuscript) is assigned a zeroth level number (`:0.1`), while the actual sutta begins at `:1.1`. 
@@ -464,13 +464,83 @@ The beauty of this approach is that we can continue to add more information inde
 
 This is like having a selection of fresh raw ingredients in your kitchen. Yes, it’s a little more work to put them together. But you can add and combine them in exactly the way that you want, and vary it every time if you like. And you know that, at the end of the day, there is nothing in your meal that doesn’t belong. 
 
+For our main SuttaCentral site, here is how we cook it. Others don’t have to do it in the same way, but still, we recommend this as a reference implementation.
+
+```
+<p>
+    <span class="evam">
+	<span class="segment" id="mn1:1.1">
+		<span class="reference">
+			<a class="sc" id="1.1" href="#1.1" title="SuttaCentral segment number">1.1</a>
+			<a class="pts" title="Pali Text Society vol/page number." id="vp-pli1.1" href="#vp-pli1.1">vp-pli1.1</a>
+		</span>
+		<span class="translation" lang="en">
+			<span class="text">So I have heard.  </span>
+		</span>
+		<span class="root" translate="no" lang="pli">
+			<span class="text">Evaṁ me sutaṁ—</span>
+		</span>
+	</span>
+    </span>
+	<span class="segment" id="mn1:1.2">
+		<span class="reference">
+			<a class="sc" id="1.2" href="#1.2" title="SuttaCentral segment number">1.2</a>
+		</span>
+		<span class="translation" lang="en">
+			<span class="text">At one time the Buddha was staying near Ukkaṭṭhā, 
+			in the Subhaga Forest at the root of a magnificent sal tree.  </span>
+		</span>
+		<span class="root" translate="no" lang="pli">
+			<span class="text">ekaṁ samayaṁ bhagavā ukkaṭṭhāyaṁ viharati subhagavane 
+			sālarājamūle.  </span>
+		</span>
+	</span>
+	<span class="segment" id="mn1:1.3">
+		<span class="reference">
+			<a class="sc" id="1.3" href="#1.3" title="SuttaCentral segment number">1.3</a>
+		</span>
+		<span class="translation" lang="en">
+			<span class="text">There the Buddha addressed the mendicants,  </span>
+		</span>
+		<span class="root" translate="no" lang="pli">
+			<span class="text">Tatra kho bhagavā bhikkhū āmantesi:  </span>
+		</span>
+	</span>
+	<span class="segment" id="mn1:1.4">
+		<span class="reference">
+			<a class="sc" id="1.4" href="#1.4" title="SuttaCentral segment number">1.4</a>
+		</span>
+		<span class="translation" lang="en">
+			<span class="text">“Mendicants!”  </span>
+		</span>
+		<span class="root" translate="no" lang="pli">
+			<span class="text">“bhikkhavo”ti.  </span>
+		</span>
+	</span>
+</p>
+```
+
+The features here are:
+
+- Includes root text, English translation, and reference numbers
+- The HTML structure accurately represents the underlying data. 
+- Class names are clear and tell you exactly what it is.
+- Different language strings have a `lang` tag.
+- Root text is labelled "do not translate" so that eg. Google translate will leave it alone.
+
+Styling (line by line, side by side, etc.) is done via CSS grid. Elements can be shown or hidden or rearranged trivially by just adding or removing a CSS class, resulting in robust and near-instantaneous changes even on a very long text like DN 16. This is possible because the HTML structure is good. Once that is done, presentation is simple. 
+
+We can easily enrich the text without cluttering the markup. For example our Vinaya texts include structural classes that allow you to easily distinguish between different parts of the text. You can see that here if you enable "Highlight text-critical details"
+
+https://suttacentral.net/pli-tv-bu-vb-ay1/en/brahmali
+
 ## There must be a catch, right?
 
 Sure! Here are a few.
 
 ### BYO cook
 
-Since the data is “uncooked” you’ll have to figure out how to cook it. You can roll your own solution, or use our [Bilara i/o script](https://github.com/suttacentral/bilara-data/blob/published/README.md#bilara-io), which extracts the data into any form you like. You can, for example, pull all the data for MN into a spreadsheet, delete the columns you don't want, then export it as a text file. A simple regex find/replace will put the text in the markup, and you’re ready to go. If you want a more customized solution, ask us, or work with your own programmers. 
+Since the data is “uncooked” you’ll have to figure out how to cook it. You can roll your own solution, or use our [Bilara i/o script](https://github.com/suttacentral/bilara-data/blob/published/README.md#bilara-io), which extracts the data into pretty much any form you like. You can, for example, pull all the data for MN into a spreadsheet, delete the columns you don't want, then export it as a text file. A simple regex find/replace will put the text in the markup, and you’re ready to go. If you want a more customized solution, ask us, or work with your own programmers. 
 
 This might seem like a hassle, but having wrangled tens of thousands of files in HTML, XML, `.docx`, `.odt`, PDF, OCR images, plain text, database export, and just about anything else, I can say with confidence that this way is a heck of a lot easier.
 
