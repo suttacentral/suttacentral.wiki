@@ -253,11 +253,11 @@ Here’s an example of a Pali text in TEI format. This was part of Marcus Bingen
           <name type="place">Sāvatthiyaṃ</name>viharati.</p>
         <p>Atha kho āyasmā <name type="person">sujāto</name>
             yena bhagavā tenupasaṅkami. Addasā kho bhagavā āyasmantaṃ sujātaṃ dūratova āgacchantaṃ. 
-                        Disvāna bhikkhū āmantesi– “ubhayenevāyaṃ, bhikkhave, kulaputto sobhati– yañca 
-                        abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato, yassa 
-                        catthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajjanti tadanuttaraṃ 
-                        brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja 
-                        viharatī”ti.
+            Disvāna bhikkhū āmantesi– “ubhayenevāyaṃ, bhikkhave, kulaputto sobhati– yañca 
+            abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato, yassa 
+            catthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajjanti tadanuttaraṃ 
+            brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja 
+            viharatī”ti.
           </p>
         <p>Idamavoca bhagavā…pe… satthā–</p>
         <lg>
@@ -288,9 +288,9 @@ The text comes with an extensive preamble that describes the markup system. Here
 <p>Anityatā-sūtram</p>
 <p>om namaḥ sarvajñāya //</p>
 <p>
-1. evam mayā śrutam, ekasmin samaye bhagavān śrāvastyāṃ viharati sma (
-<hi rend="bold">As 31</hi>
-) jetavane 'nāthapiṇḍasyārāme mahatā bhikṣusaṃghena sārdham ardhatrayodaśabhir bhikṣuśataiḥ //
+    1. evam mayā śrutam, ekasmin samaye bhagavān śrāvastyāṃ viharati sma 
+    (<hi rend="bold">As 31</hi>) jetavane 'nāthapiṇḍasyārāme mahatā bhikṣusaṃghena 
+    sārdham ardhatrayodaśabhir bhikṣuśataiḥ //
 </p>
 ```
 
@@ -317,11 +317,11 @@ Here’s the first paragraph of MN 1.
     <span class="hidden">Mūlapariyāyavagga</span>
     <span class="hidden">Mūlapariyāyasutta</span>
     <p><a class="msdiv" id="1."></a><a class="ms" id="p_9M_2"></a>
-                Evaṃ me sutaṃ—  ekaṃ samayaṃ bhagavā ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. 
-                Tatra kho bhagavā bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato 
-                paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, bhikkhave, desessāmi. 
-                Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū 
-                bhagavato paccassosuṃ. Bhagavā etadavoca— </p>
+        Evaṃ me sutaṃ—  ekaṃ samayaṃ bhagavā ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. 
+        Tatra kho bhagavā bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato 
+        paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, bhikkhave, desessāmi. 
+        Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū 
+        bhagavato paccassosuṃ. Bhagavā etadavoca— </p>
 ```
 
 So what do we have? A rudimentary header defining the HTML file. This would have been filled out in the application itself.
@@ -362,7 +362,16 @@ Such files can easily be taken up and re-applied in another context. The applica
         <span>Mūlapariyāyavagga</span>
         <h1>Mūlapariyāyasutta<h1>
     </header>
-    <p><a class="msdiv" id="1."></a><a class="ms" id="p_9M_2"></a><span class='evam'>Evaṃ me sutaṃ</span>—  ekaṃ samayaṃ bhagavā ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. Tatra kho bhagavā bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, bhikkhave, desessāmi. Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca— </p>
+    <p>
+        <a class="msdiv" id="1."></a><a class="ms" id="p_9M_2"></a>
+        <span class='evam'>Evaṃ me sutaṃ</span>—  ekaṃ samayaṃ bhagavā 
+        ukkaṭṭhāyaṃ viharati subhagavane sālarājamūle. Tatra kho bhagavā 
+        bhikkhū āmantesi—  “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato 
+        paccassosuṃ. Bhagavā etadavoca—  “sabbadhammamūlapariyāyaṃ vo, 
+        bhikkhave, desessāmi. Taṃ suṇātha, sādhukaṃ manasi karotha, 
+        bhāsissāmī”ti. “Evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. 
+        Bhagavā etadavoca— 
+    </p>
 ```
 
 It’s pretty similar, but eliminates unwanted data, uses modern semantic HTML, and adds some decorative classes; we use class `evam` to style the opening phrase with small-caps. I haven't changed the reference data here, but in our files we have added other references to eg. PTS editions.
