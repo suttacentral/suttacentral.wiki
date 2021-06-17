@@ -197,22 +197,30 @@ A naturally occurring result of the above structure is that it makes the use of 
 
 ### Addendum
 
-The following is a complete list of SC's "debaked" range-suttas (ie. meaningfully split into individual suttas using `<article id='X'>` as given in this template):
+Note that as of 17/6/2021 we have introduced a new format for verses in Bilara, which differes from that in legacy HTML. The legacy style is more concise and robust. The reason for the more verbose markup is that in the segmented texts, we sometimes get verses in Pali that are not translated (eg. because of repetition). But since the `<br>` tag is empty, it forces a line break all the same. So instead we wrap each line in a span.
 
-- Anguttara ones and twos (except an1.378-393 and an2.230-279)
-- an3.156-162
-- an3.163-182
-- an11.22-29
-- sn12.83-92
-- sn12.93-213
-- sn23.23-33
-- sn23.35-45
-- sn33.11-15
-- sn33.16-20
-- sn33.51-54
-- sn35.33-42
-- sn35.43-51
-- sn43.14-43
-- sn45.104-108
-- sn45.110-114
-- sn45.116-120
+Bilara style verse:
+
+```
+<blockquote class="gatha">
+  <p>
+    <span class="verse-line">“After a long time I see  </span>
+    <span class="verse-line">a brahmin extinguished.  </span>
+    <span class="verse-line">Neither standing nor swimming,  </span>
+    <span class="verse-line">he’s crossed over clinging to the world.”</span>
+  </p>
+</blockquote>
+```
+
+Legacy style verse:
+
+```
+<blockquote class="gatha">
+  <p>
+    “After a long time I see  <br>
+    a brahmin extinguished.  <br>
+    Neither standing nor swimming,  <br>
+    he’s crossed over clinging to the world.”<br>
+  </p>
+</blockquote>
+```
