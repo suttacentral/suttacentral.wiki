@@ -9,7 +9,6 @@ This explainer is intended as a guide for non-technical interested parties, it d
 - [`.docx`: an XML TV dinner](#docx-an-xml-tv-dinner)
 - [TEI XML: fine dining](#tei-xml-fine-dining)
 - [(x)HTML: a nice café brunch](#xhtml-a-nice-café-brunch)
-- [The basic problem](#the-basic-problem)
 - [Standoff markup in JSON: fresh raw ingredients](#standoff-markup-in-json-fresh-raw-ingredients)
 - [There must be a catch, right?](#there-must-be-a-catch-right)
   - [BYO cook](#byo-cook)
@@ -20,7 +19,7 @@ This explainer is intended as a guide for non-technical interested parties, it d
 
 Computers use binary code internally, but they need to communicate with humans, who use language expressed with alphabetic characters. So computer terminals were made using characters. It was soon found that bare characters were insufficient, and programmers began to explore ways to enrich the text output of terminals. 
 
-From the 1960s various programming solutions were developed, culminating in “Standard Generalized Markup Language” (SGML), which was adopted as an ISO standard in 1986. SGML uses the now familiar `<angle bracket>` notation. It is a highly complex specification, and in practice is usually superseded by “Extensible Markup Language” (XML), a subset of SGML, and “Hypertext Markup Language” (HTML), which began as a subset but has branched off in some ways. There are other unrelated markup systems in use (for example LaTeX), but I'll pass these over.
+From the 1960s various programming solutions were developed, culminating in “Standard Generalized Markup Language” (SGML), which was adopted as an ISO standard in 1986. SGML uses the now familiar `<angle bracket>` notation. It is a highly complex specification, and in practice is usually superseded by “Extensible Markup Language” (XML), a subset of SGML, and “Hypertext Markup Language” (HTML), which began as a subset but has branched off in some ways. There are other unrelated markup systems in use (for example LaTeX), but I’ll pass these over.
 
 XML is “extensible” which means that it can be extended and defined by the user per-application. This gives it a lot of flexibility, and today it is widely used for everything from mapping (QML) to images (SVG) to word processing documents (`.docx`, `.odt`), as well as a general data exchange format. With this generalizability comes a large overhead in complexity. It’s fair to say that [XML is used not because it’s great but because it’s there](https://multiversiondocs.blogspot.com/2018/03/the-end-of-xml.html). 
 
@@ -30,13 +29,17 @@ HTML provides a set of default tags for the most common cases of document markup
 
 ## The problem with inline markup
 
-Nevertheless, our years of experience have exposed a number of problems inherent in the idea of inline markup. The most basic issue is that inline markup *mixes data and metadata*. There is no separation of concerns. It’s always better to separate out the different kinds of data, and combine them when needed. Unfortunately, while *separating* them is easy, *recombining* them is hard.  That is the problem solved by standoff markup.
+Nevertheless, our years of experience have exposed a number of problems inherent in the idea of inline markup. The most basic issue is that inline markup *mixes data and metadata*. There is no separation of concerns. It’s always better to separate out the different kinds of data, and combine them when needed. 
+
+Consider the situation on SuttaCentral, where we have 26 translations of MN 1, in addition to the root Pali. Every single one of these translations must have its own markup, its own reference numbers, its own document structure. None of this can be shared. If someone makes a note in the English translation about an issue in the text, readers in other languages have no access to this. 
+
+While *separating* the different kinds of metadata is fairly easy, *recombining* them is hard.  That is the problem solved by standoff markup.
 
 But this is not easy to understand in the abstract, so let me give some examples. Since you may not be familiar with code, I’ll illustrate with something that everyone knows and loves: food!
 
 ## `.docx`: an XML TV dinner
 
-Microsoft Word saves documents in the `.docx` format; the “x” isn’t there to look cool, it stands for “XML”. In fact `.docx` is just a bunch of zipped XML files. You can easily look inside it: change the extension to `.zip` and unzip it (make a backup first!) Inside is a whole bunch of files, which will differ according to your document. I don’t know much about how it all works, but basically these all tell Microsoft Word how to handle the file. Of course, this means that the document is heavily restricted to one specific piece of proprietary software. For my example, I'm using a random file I found on my computer, which is a French translation of MN1 Mūlapariyāya. Let’s see what’s inside!
+Microsoft Word saves documents in the `.docx` format; the “x” isn’t there to look cool, it stands for “XML”. In fact `.docx` is just a bunch of zipped XML files. You can easily look inside it: change the extension to `.zip` and unzip it (make a backup first!) Inside is a whole bunch of files, which will differ according to your document. I don’t know much about how it all works, but basically these all tell Microsoft Word how to handle the file. Of course, this means that the document is heavily restricted to one specific piece of proprietary software. For my example, I’m using a random file I found on my computer, which is a French translation of MN1 Mūlapariyāya. Let’s see what’s inside!
 
 First I see a few folders: docProps, _rels, word, as well as a XML file called content types. No idea what any of this means, but let’s try to find the actual content. It seems that that is in `word/document.xml`. Open it up in a text editor or browser (for XML files a browser will show you the underlying code, not the presentation as with HTML). 
 
@@ -277,7 +280,7 @@ Note what’s here:
 - names of places and persons are labelled, this is handy!
 - Verse uses TEI dedicated markup style
 
-So that's all good, nice and clear. There’s nothing here that couldn’t be done more easily in HTML, though.
+So that’s all good, nice and clear. There’s nothing here that couldn’t be done more easily in HTML, though.
 
 The long-standing GRETIL project has digitized many of the available Sanskrit and other texts. The markup style has always been minimal, barely more than plain text. recently they have begun serving TEI versions of their texts. Let’s see what they have! This is from a Sanskrit [Anityasutra](http://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_anityatAsUtra.xml) text.
 
@@ -374,15 +377,9 @@ Such files can easily be taken up and re-applied in another context. The applica
     </p>
 ```
 
-It’s pretty similar, but eliminates unwanted data, uses modern semantic HTML, and adds some decorative classes; we use class `evam` to style the opening phrase with small-caps. I haven't changed the reference data here, but in our files we have added other references to eg. PTS editions.
+It’s pretty similar, but eliminates unwanted data, uses modern semantic HTML, and adds some decorative classes; we use class `evam` to style the opening phrase with small-caps. I haven’t changed the reference data here, but in our files we have added other references to eg. PTS editions.
 
 Compared to the MS edition, we have removed some kinds of information: navigation logic and styles. But there is still a variety of data here, and it all starts to add to greater complexity. The more information is included, the harder it is to handle. The more errors will appear, and the more complex the application needs to be to make sense of it all. It gets brittle fast. While we avoid the problem of meaningless junk found in `.docx` files, even meaningful information is a burden to handle.
-
-## The basic problem
-
-There is one fundamental limitation that markup can never overcome: it is always restricted to one file and one set of content.
-
-Consider the situation on SuttaCentral, where we have 26 translations of this text, in addition to the root Pali. Every single one of these translations must have its own markup, its own reference numbers, its own document structure. None of this can be shared. If someone makes a note in the English translation about an issue in the text, readers in other languages have no access to this. 
 
 ## Standoff markup in JSON: fresh raw ingredients
 
@@ -526,11 +523,11 @@ The features here are:
 - The HTML structure accurately represents the underlying data. 
 - Class names are clear and tell you exactly what it is.
 - Different language strings have a `lang` tag.
-- Root text is labelled "do not translate" so that eg. Google translate will leave it alone.
+- Root text is labelled “do not translate” so that eg. Google translate will leave it alone.
 
 Styling (line by line, side by side, etc.) is done via CSS grid. Elements can be shown or hidden or rearranged trivially by just adding or removing a CSS class, resulting in robust and near-instantaneous changes even on a very long text like DN 16. This is possible because the HTML structure is good. Once that is done, presentation is simple. 
 
-We can easily enrich the text without cluttering the markup. For example our Vinaya texts include structural classes that allow you to easily distinguish between different parts of the text. You can see that here if you enable "Highlight text-critical details"
+We can easily enrich the text without cluttering the markup. For example our Vinaya texts include structural classes that allow you to easily distinguish between different parts of the text. You can see that here if you enable “Highlight text-critical details”
 
 https://suttacentral.net/pli-tv-bu-vb-ay1/en/brahmali
 
@@ -540,7 +537,7 @@ Sure! Here are a few.
 
 ### BYO cook
 
-Since the data is “uncooked” you’ll have to figure out how to cook it. You can roll your own solution, or use our [Bilara i/o script](https://github.com/suttacentral/bilara-data/blob/published/README.md#bilara-io), which extracts the data into pretty much any form you like. You can, for example, pull all the data for MN into a spreadsheet, delete the columns you don't want, then export it as a text file. A simple regex find/replace will put the text in the markup, and you’re ready to go. If you want a more customized solution, ask us, or work with your own programmers. 
+Since the data is “uncooked” you’ll have to figure out how to cook it. You can roll your own solution, or use our [Bilara i/o script](https://github.com/suttacentral/bilara-data/blob/published/README.md#bilara-io), which extracts the data into pretty much any form you like. You can, for example, pull all the data for MN into a spreadsheet, delete the columns you don’t want, then export it as a text file. A simple regex find/replace will put the text in the markup, and you’re ready to go. If you want a more customized solution, ask us, or work with your own programmers. 
 
 This might seem like a hassle, but having wrangled tens of thousands of files in HTML, XML, `.docx`, `.odt`, PDF, OCR images, plain text, database export, and just about anything else, I can say with confidence that this way is a heck of a lot easier.
 
