@@ -202,12 +202,13 @@ Note that as of 17/6/2021 we have introduced a new format for verses in Bilara, 
 Bilara style verse:
 
 ```
-<blockquote class="gatha">
+<blockquote class='gatha'>
   <p>
-    <span class="verse-line">“After a long time I see  </span>
-    <span class="verse-line">a brahmin extinguished.  </span>
-    <span class="verse-line">Neither standing nor swimming,  </span>
-    <span class="verse-line">he’s crossed over clinging to the world.”</span>
+    <span class='verse-line'>“After a long time I see,  </span>
+    <span class='speaker'>said the Buddha, </span> /* optional line identifying the speaker */
+    <span class='verse-line'>a brahmin extinguished.  </span>
+    <span class='verse-line'>Neither standing nor swimming,  </span>
+    <span class='verse-line'>he’s crossed over clinging to the world.”</span>
   </p>
 </blockquote>
 ```
