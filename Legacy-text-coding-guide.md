@@ -418,5 +418,5 @@ Some common things to watch for:
 
 - SC uses single quotes (`'`) for attributes across all its HTML.
 - Never set headings or anything else in UPPERCASE. Use Capital Case.
-- All texts must be processed with HTML Tidy before publication, and must display zero errors or warnings.
+- All texts must be processed with HTML Tidy before publication, and must display zero errors or warnings. (except for empty title tags)
 - Always set text with one line per block element. Never insert extra new lines.
