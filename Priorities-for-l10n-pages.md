@@ -1,3 +1,8 @@
+********************************
+* Note: the information on this
+* page is obsolete
+********************************
+
 There are currently 40 pages listed under site-localization on Pootle.
 
 https://pootle.suttacentral.net/templates/site-localization/
