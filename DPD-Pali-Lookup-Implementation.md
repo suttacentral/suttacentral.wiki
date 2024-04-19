@@ -4,7 +4,9 @@ From https://github.com/digitalpalidictionary/dpd-db/tree/feature/db-relations/t
 
 See https://github.com/digitalpalidictionary/dpd-db/tree/feature/db-relations/tbw for explaination
 
-## Using JSON?
+## Using JSON or API?
+
+### JSON
 
 As there is an error loading JSON ? I created the js file instead by hand.
 
@@ -20,6 +22,13 @@ import { dpd_i2h } from '../../files/dpd/dpd_i2h.js'
 
 Could be used directly in `client/elements/lookups/sc-lookup-pli.js`
 
+### DB
+
+I have not used the arango database, but simply the json file from the link above. I don't know what is the best approach, loading js or feeding the data in the database and making request. I have not used much db in my programming life.
+
+These json file could be fetched automatically from dpd repo when building Suttacentral for prod.
+
+Also, if the DPD is implemented in the API, it would also serve in the defintion page https://suttacentral.net/define isn't it?
 
 ## To Do
 
