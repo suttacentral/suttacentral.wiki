@@ -4,47 +4,33 @@ From https://github.com/digitalpalidictionary/dpd-db/tree/feature/db-relations/t
 
 See https://github.com/digitalpalidictionary/dpd-db/tree/feature/db-relations/tbw for explaination
 
-## Using JSON or API?
+## Using JSON 
 
-### JSON
+Currently, sc-data repo has a dpd directory for placing related files:
 
-As there is an error loading JSON ? I created the js file instead by hand.
+https://github.com/suttacentral/sc-data/tree/main/dpd
 
-- [ ] Can we modify the server config to allow JSON to be imported in the code?
-
-Then 
-
-```
-import { dpd_deconstructor } from '../../files/dpd/dpd_deconstructor.js'
-import { dpd_ebts } from '../../files/dpd/dpd_ebts.js' 
-import { dpd_i2h } from '../../files/dpd/dpd_i2h.js' 
-```
-
-Could be used directly in `client/elements/lookups/sc-lookup-pli.js`
-
-### DB
-
-I have not used the arango database, but simply the json file from the link above. I don't know what is the best approach, loading js or feeding the data in the database and making request. I have not used much db in my programming life.
-
-These json file could be fetched automatically from dpd repo when building Suttacentral for prod.
-
-Also, if the DPD is implemented in the API, it would also serve in the defintion page https://suttacentral.net/define isn't it?
+The data here is converted and used to import into the database.
 
 ## To Do
 
 ### Important
 
-- [x] Start with the **headword** (dhamma 1.1) before the part of speech (masc) because very often one inflected form is shared by two very different headwords.
-- [ ] Make sure that the DPD lookup function is only triggered when English is ticked off in the preferences. **Use normal lookup for other language**
-- [ ] With the whole dictionary contained in the footer section, you could **make any word in that section clickable**, which would perform another dictionary search. That will be useful for deconstructed compounds, components of words, roots, etc. Maybe forward and back arrows to move back and forth between new and old dict searches. 
+- [ ] bold tags are currently being displayed instead of rendered (To be tested, works well on chrome at 23 may 2024)
+- [ ] Add information about DPD in the info bubble of the bottom windo. The information in the help needs to be updated with Source: Digital Pāḷi Dictionary https://digitalpalidictionary.github.io/
 
 ### Secondary
 
+- [ ] With the whole dictionary contained in the footer section, you could **make any word in that section clickable**, which would perform another dictionary search. That will be useful for deconstructed compounds, components of words, roots, etc. Maybe forward and back arrows to move back and forth between new and old dict searches. 
 - [ ] A future possibility is to include the **English to Pāḷi dictionary for reverse lookup**.
-- [ ] Populate **definition page with DPD**: when you click on one of the headwords in the lookup definitions (so in the image above `mahantā` and `mahata` that it will take you to a definition page like [https://suttacentral.net/define/mahatā](https://suttacentral.net/define/mahat%C4%81).In the current version of the production site, as long as those words in the lookup have at least a definition in the NCPED, then at a minimum that will be shown on that definition page. I don't think the DPD definitions have been added to that definition page, but that should probably be part of this whole project.
-- [ ] Add information about DPD in the info bubble of the bottom window
+- [ ] Populate **definition page with DPD**: when you click on one of the headwords in the lookup definitions that it will take you to a definition page like [https://suttacentral.net/define/mahatā](https://suttacentral.net/define/mahat%C4%81)
 - [ ] Use different style for grammar (there is already a class). There is also a xr style ?
 - [ ] Many word in the DPD are cut (sandhi) via the same root model, but there are variations sometimes. Do we want to cluster the entries by variation of the sandhi and then make the UI look better? The way it works now is the root analysis is presented (and repeated if similar) after each definition.
+
+### Completed
+
+- [x] Start with the **headword** (dhamma 1.1) before the part of speech (masc) because very often one inflected form is shared by two very different headwords.
+- [x] Make sure that the DPD lookup function is only triggered when English is ticked off in the preferences. **Use normal lookup for other language**
 
 ## Feature Discussion
 
