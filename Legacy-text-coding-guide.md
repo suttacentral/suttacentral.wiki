@@ -189,28 +189,28 @@ clearly comprehending.</p>
 and addressed him in verse:</p>
 <blockquote class='gatha'>
 <p><a class='ref sc' id='sc3' href='#sc3'>SC 3</a>“Do you lie down in a daze or drunk on 
-poetry?
-Don’t you have sufficient goals to meet?
-Alone in a secluded lodging
+poetry?<br>
+Don’t you have sufficient goals to meet?<br>
+Alone in a secluded lodging<br>
 Why do you sleep with a drowsy face?”</p>
 </blockquote>
 <p class='speaker'>The Blessed One:</p>
 <blockquote class='gatha'>
-<p><a class='ref sc' id='sc4' href='#sc4'>SC 4</a>“I do not lie in a daze or drunk on poetry;
-Having reached the goal, I am rid of sorrow.
-Alone in a secluded lodging
+<p><a class='ref sc' id='sc4' href='#sc4'>SC 4</a>“I do not lie in a daze or drunk on poetry;<br>
+Having reached the goal, I am rid of sorrow.<br>
+Alone in a secluded lodging<br>
 I lie down full of compassion for all beings.</p>
-<p><a class='ref sc' id='sc5' href='#sc5'>SC 5</a> “Even those with a dart stuck in the breast
-Piercing their heart moment by moment—
+<p><a class='ref sc' id='sc5' href='#sc5'>SC 5</a> “Even those with a dart stuck in the breast<br>
+Piercing their heart moment by moment—<br>
 Even these here, stricken, get to sleep; <a class='ref pts-vp-pli' 
 id='pts-vp-pli1.111' href='#pts-vp-pli1.111'>PTS vp Pali 1.111</a>
-So why should I not get to sleep
+So why should I not get to sleep<br>
 When my dart has been drawn out?</p>
-<p><a class='ref sc' id='sc6' href='#sc6'>SC 6</a>“I do not lie awake in dread,
-Nor am I afraid to sleep.
-The nights and days do not afflict me,
-I see for myself no decline in the world.
-Therefore I can sleep in peace,
+<p><a class='ref sc' id='sc6' href='#sc6'>SC 6</a>“I do not lie awake in dread,<br>
+Nor am I afraid to sleep.<br>
+The nights and days do not afflict me,<br>
+I see for myself no decline in the world.<br>
+Therefore I can sleep in peace,<br>
 Full of compassion for all beings.”</p>
 </blockquote>
 <p>Then Mara the Evil One … disappeared right there.</p>
