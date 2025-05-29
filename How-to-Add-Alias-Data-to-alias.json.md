@@ -35,7 +35,6 @@ This guide explains how to add alias data to the `alias.json` file in the `sc-da
    - Create a **Pull Request (PR)** to merge your changes into the main repository.  
 
 ## Guidelines  
-- Use lowercase letters.  
 - Keep aliases concise and relevant.  
 
 For questions, discuss in the PR or open an issue.  
